@@ -2,7 +2,7 @@
   {
     "week": "2026-W48",
     "label": "Week of November 23\u201327, 2026",
-    "generated": "2026-11-29T19:54:01.037679+00:00",
+    "generated": "2026-11-29T23:00:32.348345+00:00",
     "bullets": [
       {
         "headline": "Anthropic stock falls below $83 IPO price, but analysts are still largely positive",
@@ -11,10 +11,10 @@
         "link": "https://www.cnbc.com/2026/11/24/anthropic-stock-ipo-price.html"
       },
       {
-        "headline": "Nvidia board's Huang reversal raises doubts about independence, critics say",
+        "headline": "VIEW Nvidia reinstates Jensen Huang as CEO, igniting tech surge",
         "source": "Reuters",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc0s4b2VlR0lnRDlhYWpheHZuRHcwNmd3VWFzUFZTZkNfbjlYaG8ybDVjZ1d4VlFXS3JaZmFWTjhkTlpaeTBKVTN3aGV1eERkMFlmZGRxUzVsYzRaZFhNblp5S2d0czFZV3ZJZVpOc0c4YlJJazhiQzlYYkFJYUo5YnhfMklmdDVGVklQMHBCQkN6dVRLQkRHWEFGaDZQMFBDblJzam5wSTFxdWd5SUdNRXdpUVRSVzNFYmNOUFo0SkllU0FMSF9lbQ?oc=5"
+        "section": "Tech & Fintech",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWmN5QUFQSGxDSlRyR3gxZzZQczRFSC1SNjFtY0xtMkM4cjhwbnZndkNaSW5JVDNvVVYxMDdObkhjcVZIMVpVZ2FoVFdNZ3NGQU9hckJhZUx6M0dfMERucTNVZk9aamhpRU85TE96c1pEdGUyTlhyZVRMWlNPNUJ1TG1mLTJadHltZ1Utal85WFlTb09aTXF3MTBXNG1TZ0EzeHYzUFNadw?oc=5"
       },
       {
         "headline": "CrowdStrike to acquire Zscaler in a $44 billion deal that would create a cybersecurity giant",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 1140,
-      "Macro & Economy": 807,
-      "Investment Banking & Deals": 1115,
-      "Real Estate & REITs": 310,
-      "Earnings & Results": 587,
-      "Tech & Fintech": 814
+      "Stock Market & Equities": 1169,
+      "Macro & Economy": 818,
+      "Investment Banking & Deals": 1130,
+      "Real Estate & REITs": 316,
+      "Earnings & Results": 596,
+      "Tech & Fintech": 823
     }
   },
   {
