@@ -2,7 +2,7 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-11-30T18:00:37.677188+00:00",
+    "generated": "2026-11-30T22:00:32.796538+00:00",
     "bullets": [
       {
         "headline": "Canada's third quarter GDP grows 2.2% led by government, business spending",
@@ -11,10 +11,10 @@
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzEwUjNTWWZPVS0zd3VidlRrbWxjNHBadWRORVh4bzFOeG9zQUNUWG9BdnNFdlV0aE0zaXFLY2ZXdVFLTjZCMjQwQWNfb2YwUF9PR3ZuN0MtSndJeTdYVUZkakp4Mk00SEkwN0duZkdhalNheE9BZnpmb1FPT1RtZXVHTDdoOUlFMW1XQkdISzJIeXhZVnVRUUtTRWE5M3A4R0I0SnN3NnB2RW1CelNUbGVVdldwX1RDMDNpREpB?oc=5"
       },
       {
-        "headline": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+        "headline": "SpaceX and Tesla Get Closer to a Merger",
         "source": "WSJ",
         "section": "Investment Banking & Deals",
-        "link": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=rss_Technology"
+        "link": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main"
       },
       {
         "headline": "Iran\u2019s currency hits another record low, and other Mideast news",
@@ -29,37 +29,37 @@
         "link": "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video"
       },
       {
+        "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+        "source": "CNBC",
+        "section": "Tech & Fintech",
+        "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+      },
+      {
         "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
         "source": "CNBC",
         "section": "Tech & Fintech",
         "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
       },
       {
+        "headline": "Stocks Climb As Tech Firms Extend Recovery",
+        "source": "Barron's",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS0h6c0lLV1ZoQmkxZXRBSW5UWjBMcXRXRnlDRTFpQTRwTjlXMnZYbDd4T0tGck05VFM5YmtsQXZNWFVwWF9WMUpMWVMzaWtZUEVnTVR4aGswWU9nYktNbXNyZFJJdkpycjQtaHk1LUVlaDRMTk9iR3ZtdnMxbzBObzNrc1N6SzdkcWpQOWlzM2JNSWZTUjlOS1V3NEY?oc=5"
+      },
+      {
         "headline": "This biotech\u2019s stock rocketed 69% after lung-cancer drug outperforms Merck\u2019s Keytruda",
         "source": "MarketWatch",
         "section": "Tech & Fintech",
         "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories"
-      },
-      {
-        "headline": "International Criminal Court meets under cloud of US sanctions",
-        "source": "Reuters",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5"
-      },
-      {
-        "headline": "News | Axia to take Plaza Retail REIT private in $1.3 billion deal",
-        "source": "CoStar",
-        "section": "Real Estate & REITs",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZGtkSDJoT1NUYmY0RE5lMk1XMjhRQjQtSXVXcDJoSWhWS3U4VUZhd01CTGt4b2xDMzNjbWJmTVVNSG5KU0VRallSel9FU25OUlFMUF8zYXJkUkdWQ3ZRMHZZeFkwdmI3NDgzYUVfUDk5R05oY0xwMWphM1ZkVDgtMzdBSXM3OHR0Mmt0TWJCTzJONlEyUVlMbGpydU1QdGd0N0E?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 146,
-      "Macro & Economy": 122,
-      "Investment Banking & Deals": 97,
-      "Real Estate & REITs": 54,
-      "Earnings & Results": 70,
-      "Tech & Fintech": 132
+      "Stock Market & Equities": 169,
+      "Macro & Economy": 141,
+      "Investment Banking & Deals": 113,
+      "Real Estate & REITs": 82,
+      "Earnings & Results": 96,
+      "Tech & Fintech": 157
     }
   },
   {
