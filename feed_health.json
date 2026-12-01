@@ -9,9 +9,9 @@
     "kept": 53,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Stock Market & Equities | Bloomberg": {
     "section": "Stock Market & Equities",
@@ -23,9 +23,9 @@
     "kept": 16,
     "junk": 0,
     "off_topic": 3,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Stock Market & Equities | FT": {
     "section": "Stock Market & Equities",
@@ -37,9 +37,9 @@
     "kept": 25,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Stock Market & Equities | MarketWatch": {
     "section": "Stock Market & Equities",
@@ -51,9 +51,9 @@
     "kept": 7,
     "junk": 0,
     "off_topic": 3,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Stock Market & Equities | CNBC": {
     "section": "Stock Market & Equities",
@@ -65,9 +65,9 @@
     "kept": 5,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Stock Market & Equities | Reuters/AP/Barron's markets search": {
     "section": "Stock Market & Equities",
@@ -79,9 +79,9 @@
     "kept": 40,
     "junk": 2,
     "off_topic": 58,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | WSJ": {
     "section": "Macro & Economy",
@@ -93,9 +93,9 @@
     "kept": 19,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | Bloomberg": {
     "section": "Macro & Economy",
@@ -107,9 +107,9 @@
     "kept": 20,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | FT": {
     "section": "Macro & Economy",
@@ -121,9 +121,9 @@
     "kept": 25,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | CNBC": {
     "section": "Macro & Economy",
@@ -135,9 +135,9 @@
     "kept": 12,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | NYT": {
     "section": "Macro & Economy",
@@ -149,9 +149,9 @@
     "kept": 4,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | Investing.com": {
     "section": "Macro & Economy",
@@ -163,9 +163,9 @@
     "kept": 9,
     "junk": 0,
     "off_topic": 1,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | Federal Reserve": {
     "section": "Macro & Economy",
@@ -177,8 +177,8 @@
     "kept": 3,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
-    "consecutive_failures": 6,
+    "last_run": "2026-12-01T01:00+00:00",
+    "consecutive_failures": 7,
     "last_success": "2026-11-29T19:54+00:00"
   },
   "Macro & Economy | Project Syndicate": {
@@ -191,9 +191,9 @@
     "kept": 0,
     "junk": 0,
     "off_topic": 20,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Macro & Economy | Fed & rates search": {
     "section": "Macro & Economy",
@@ -201,13 +201,13 @@
     "url": "https://news.google.com/rss/search?q=%28%22Federal+Reserve%22+OR+%22rate+cut%22+OR+inflation+OR+%22jobs+report%22+OR+%22treasury+yields%22%29+%28site%3Areuters.com+OR+site%3Aapnews.com+OR+site%3Abloomberg.com+OR+site%3Awsj.com+OR+site%3Aft.com+OR+site%3Acnbc.com+OR+site%3Abarrons.com+OR+site%3Aaxios.com+OR+site%3Anytimes.com+OR+site%3Amarketwatch.com%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
     "status": "ok",
     "newest_age_days": 0.0,
-    "fresh": 99,
-    "kept": 97,
+    "fresh": 100,
+    "kept": 98,
     "junk": 2,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | DealBook": {
     "section": "Investment Banking & Deals",
@@ -219,9 +219,9 @@
     "kept": 17,
     "junk": 1,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | PE Hub search": {
     "section": "Investment Banking & Deals",
@@ -233,9 +233,9 @@
     "kept": 0,
     "junk": 1,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | PEI search": {
     "section": "Investment Banking & Deals",
@@ -243,13 +243,13 @@
     "url": "https://news.google.com/rss/search?q=site%3Aprivateequityinternational.com+when%3A3d&hl=en-US&gl=US&ceid=US:en",
     "status": "ok",
     "newest_age_days": 0.0,
-    "fresh": 66,
-    "kept": 43,
-    "junk": 23,
+    "fresh": 67,
+    "kept": 42,
+    "junk": 25,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | Crunchbase News": {
     "section": "Investment Banking & Deals",
@@ -261,9 +261,9 @@
     "kept": 5,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | Money Stuff": {
     "section": "Investment Banking & Deals",
@@ -275,9 +275,9 @@
     "kept": 2,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | M&A search": {
     "section": "Investment Banking & Deals",
@@ -289,9 +289,9 @@
     "kept": 28,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | IPO search": {
     "section": "Investment Banking & Deals",
@@ -299,13 +299,13 @@
     "url": "https://news.google.com/rss/search?q=IPO+%28prices+OR+files+OR+debut+OR+%22going+public%22+OR+%22S-1%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
     "status": "ok",
     "newest_age_days": 0.0,
-    "fresh": 30,
-    "kept": 27,
+    "fresh": 31,
+    "kept": 28,
     "junk": 3,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Investment Banking & Deals | Private equity search": {
     "section": "Investment Banking & Deals",
@@ -313,13 +313,13 @@
     "url": "https://news.google.com/rss/search?q=%22private+equity%22+%28acquire+OR+buyout+OR+stake+OR+fundraise+OR+%22closes+fund%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
     "status": "ok",
     "newest_age_days": 0.1,
-    "fresh": 53,
-    "kept": 48,
-    "junk": 5,
+    "fresh": 26,
+    "kept": 23,
+    "junk": 3,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Real Estate & REITs | Commercial Observer": {
     "section": "Real Estate & REITs",
@@ -331,9 +331,9 @@
     "kept": 17,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Real Estate & REITs | Bisnow": {
     "section": "Real Estate & REITs",
@@ -345,9 +345,9 @@
     "kept": 14,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Real Estate & REITs | HousingWire": {
     "section": "Real Estate & REITs",
@@ -359,9 +359,9 @@
     "kept": 10,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Real Estate & REITs | Connect CRE": {
     "section": "Real Estate & REITs",
@@ -373,9 +373,9 @@
     "kept": 10,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Real Estate & REITs | CNBC": {
     "section": "Real Estate & REITs",
@@ -387,9 +387,9 @@
     "kept": 3,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Real Estate & REITs | WSJ": {
     "section": "Real Estate & REITs",
@@ -401,9 +401,9 @@
     "kept": 9,
     "junk": 1,
     "off_topic": 7,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Real Estate & REITs | REIT deals search": {
     "section": "Real Estate & REITs",
@@ -415,9 +415,9 @@
     "kept": 11,
     "junk": 8,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Earnings & Results | Seeking Alpha": {
     "section": "Earnings & Results",
@@ -429,9 +429,9 @@
     "kept": 10,
     "junk": 10,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Earnings & Results | Investing.com": {
     "section": "Earnings & Results",
@@ -443,9 +443,9 @@
     "kept": 10,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Earnings & Results | CNBC": {
     "section": "Earnings & Results",
@@ -457,8 +457,8 @@
     "kept": 3,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
-    "consecutive_failures": 9,
+    "last_run": "2026-12-01T01:00+00:00",
+    "consecutive_failures": 10,
     "last_success": "2026-11-28T19:30+00:00"
   },
   "Earnings & Results | Earnings search": {
@@ -467,13 +467,13 @@
     "url": "https://news.google.com/rss/search?q=%28intitle%3Aearnings+OR+intitle%3Aprofit+OR+intitle%3Arevenue+OR+intitle%3Aresults+OR+intitle%3Aquarter%29+%28site%3Areuters.com+OR+site%3Aapnews.com+OR+site%3Abloomberg.com+OR+site%3Awsj.com+OR+site%3Aft.com+OR+site%3Acnbc.com+OR+site%3Abarrons.com+OR+site%3Aaxios.com+OR+site%3Anytimes.com+OR+site%3Amarketwatch.com%29+when%3A1d&hl=en-US&gl=US&ceid=US:en",
     "status": "ok",
     "newest_age_days": 0.1,
-    "fresh": 86,
-    "kept": 85,
+    "fresh": 84,
+    "kept": 83,
     "junk": 1,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Earnings & Results | Guidance search": {
     "section": "Earnings & Results",
@@ -481,13 +481,13 @@
     "url": "https://news.google.com/rss/search?q=%28%22raises+guidance%22+OR+%22cuts+guidance%22+OR+%22raised+its+forecast%22+OR+%22lowered+its+forecast%22+OR+%22full-year+outlook%22%29+when%3A2d&hl=en-US&gl=US&ceid=US:en",
     "status": "ok",
     "newest_age_days": 0.1,
-    "fresh": 17,
-    "kept": 11,
-    "junk": 6,
+    "fresh": 27,
+    "kept": 19,
+    "junk": 8,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Tech & Fintech | Bloomberg": {
     "section": "Tech & Fintech",
@@ -499,9 +499,9 @@
     "kept": 19,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Tech & Fintech | WSJ": {
     "section": "Tech & Fintech",
@@ -513,9 +513,9 @@
     "kept": 12,
     "junk": 0,
     "off_topic": 24,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Tech & Fintech | CNBC": {
     "section": "Tech & Fintech",
@@ -527,9 +527,9 @@
     "kept": 14,
     "junk": 0,
     "off_topic": 16,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Tech & Fintech | TechCrunch": {
     "section": "Tech & Fintech",
@@ -541,9 +541,9 @@
     "kept": 4,
     "junk": 0,
     "off_topic": 16,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Tech & Fintech | Finextra": {
     "section": "Tech & Fintech",
@@ -555,9 +555,9 @@
     "kept": 29,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Tech & Fintech | CoinDesk": {
     "section": "Tech & Fintech",
@@ -569,9 +569,9 @@
     "kept": 25,
     "junk": 0,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   },
   "Tech & Fintech | Fintech search": {
     "section": "Tech & Fintech",
@@ -583,8 +583,8 @@
     "kept": 49,
     "junk": 6,
     "off_topic": 0,
-    "last_run": "2026-12-01T00:56+00:00",
+    "last_run": "2026-12-01T01:00+00:00",
     "consecutive_failures": 0,
-    "last_success": "2026-12-01T00:56+00:00"
+    "last_success": "2026-12-01T01:00+00:00"
   }
 }
