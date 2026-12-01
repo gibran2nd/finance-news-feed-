@@ -2,19 +2,37 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-01T15:00:33.788124+00:00",
+    "generated": "2026-12-01T18:00:39.692152+00:00",
     "bullets": [
       {
-        "headline": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-        "source": "CNBC",
+        "headline": "Nvidia\u2019s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+        "source": "AP",
         "section": "Tech & Fintech",
-        "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
       },
       {
-        "headline": "Euro zone inflation eases but December rate hike still likely",
+        "headline": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+        "source": "CoinDesk",
+        "section": "Tech & Fintech",
+        "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical"
+      },
+      {
+        "headline": "Nigeria's Dangote oil refinery lists shares after Africa's biggest IPO",
         "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5"
+      },
+      {
+        "headline": "Plaza Retail REIT Enters $1.3-Billion Acquisition Agreement with Axia",
+        "source": "The Globe and Mail",
+        "section": "Real Estate & REITs",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYnA4X1pnMklTVlBzMWZLMDR6RWFGc3IyNjRJY3UzMnVvWGRlTnZLUGFZRUl4aEZ5RGN2OFZrUDhDRDBOenRDdTc4bjZiVGw4a0p2NWUzb09UNVhLUlhuUzA3bDdBZWctNG9pdmpoLWVJUWs0MENIRC1vVHpBOEg5cjkycWdTWWJQV0txbUVERUJyM2hMTzloaXluSGdqOVUxVUZfRENFcDlPMHBJSnh4Vk5SY0Y5WksyU2lVSWk2b1Zyd1dkc0NqUFdseEpDNUwxT08zWlhSdFZGLXdnQWY3dW9UVQ?oc=5"
+      },
+      {
+        "headline": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+        "source": "CNBC",
         "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1ZBSUxIak1DQWlUZGowbHVrM0dsQXJFLXoxLVY4Q0JXeS1UTFBjaC1tN1o2dmU1RUdVTWRmV3hKVTdKOVR5MFRqaDNud2p1SHFyOFE1V2p2cWtxREpRd01mZWdfN0plU0pfVFpLX1dWYW9oblpoRFlkM1FhaERfZUVSc3RmMWJPM2xvbFhERDVsdFdfR3BwSVV3RjB5UzF3ZDJHNlFwTDh2MG8z?oc=5"
+        "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
       },
       {
         "headline": "South Korea November exports double to record on chip boom",
@@ -23,43 +41,25 @@
         "link": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202"
       },
       {
-        "headline": "Canada Economy Grew 2.2% in Third Quarter",
+        "headline": "China Curbs Some Humanoid Robot Exports Over Security Concerns",
         "source": "Bloomberg",
         "section": "Macro & Economy",
-        "link": "https://www.bloomberg.com/news/articles/2026-11-30/canada-economy-grew-2-2-in-third-quarter-beating-expectations"
+        "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns"
       },
       {
-        "headline": "Bloom Energy Stock Soars. SpaceX Could Be Its Next Big Customer.",
-        "source": "Barron's",
-        "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5"
-      },
-      {
-        "headline": "Plaza Retail REIT Enters into Agreement to be Acquired by Axia Real Assets in $1.3 Billion Transaction",
-        "source": "Retail Insider",
-        "section": "Real Estate & REITs",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOckkwcFIySnBBQUx6MFI3UlB1MnRRRDRoMEwzMW1UM3dmSnhpWXBmQ1hxcDlqMFVZZGlkMWItbWxXZS12b2lyTXA4RlZkdzQtbkw1LTBkWk5iaTFNTnpnY2ROMWdFU210OHc5Wkx4MEZzQS1Hb1FqUmNWenpudzBJY29rMWpQSU5zRmdhVmNLZy13ME5sUzVRcmxJeElmQUF5NjFSRTZzTVlWS1hqRTZfOE0zSG4yRGx0WFNMTGtMSU9sVHI0RmtNYmxmRWRzMlZrUllyM0xLakNZSlpLV0R4STJIc0hGRFlPeDZLRUZ2VkFwUlRvcUw5c0xVQVhGMFpf?oc=5"
-      },
-      {
-        "headline": "Nigeria's Dangote refinery shares jump 30% in record Africa IPO debut",
-        "source": "TradingView",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeVg5VDZMUFhNMzByYzNIOEVoMkw0M1gzSlBQU0QzTUdGZUJpRXJJOHlmMFY3bFZWcmRnVmFqY0FsakZQb0NqTnJsQ2pzdTJQNWg4UkQ2UUk3LUhfTWJXSzQzZWZOU3ZqZ2Nkajg1NEhyNFhKU1ZxME4tTW00aEROczNPR1dKaVJDQXhMeVE0bVQtczQ4N0VQLWdMX1JPZHFtb01haEJXMDdhYWliZGI3aHpnbUlVZXZYNmNRQ1JWRTJNU01GNGRpMDdLOWFNS1A2SWJnZg?oc=5"
-      },
-      {
-        "headline": "Dan Niles Called Anthropic\u2019s IPO Debut Unsuccessful Despite a First-Day Gain. Don\u2019t Chase ANT Stock Here.",
-        "source": "Barchart.com",
-        "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQM0hJMWlWMVFVY2h1Nk1KNTRLYzJiMllCMUlHOVotaE5DOVF3MWJfM2l1UmkzODVwMzBwazVEcTFaQ2RpTE02MUtzSWQxRHM0ZmMwbU1FdTBPWUR1ZWV3c2djc1c5VmQ0TmFveU84a0dEZkJjMzdrQlNWMDV1X3FDRlM4VFlkb09qQjFxSm9FSHU2YnBLSjgzVGZMbGZaVnJDYS12VDhMSHVMTkJHOVVQS2U1cDJ3dUVIaTl6YWxDRHJLSGhHZlllU3BTZHZkS0tVTXZJTU9mT2p6VFl2SVE?oc=5"
+        "headline": "Canada\u2019s Economy Grows Stronger-Than-Expected 2.2%",
+        "source": "WSJ",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWZfcm1iMzBVUi14cjBLSXY0SmdBTU9XVUhaSzF5SHBHUmREdFZrVDYxeWtlck1Xd0Ywc0NIcDJNRkVtSWZkWFc2Tmd6cVU3SUl1RUFFVXhzN2N0c1lmelJnVU43VldKVGpLNU4zMkJqS2VFTnJNRDlEQXEwdjYyWkFJRUNkVGdqQUtUdjRwcTZ5aWFySnl2NmszY1ExeW5BRldN?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 311,
-      "Macro & Economy": 282,
-      "Investment Banking & Deals": 254,
-      "Real Estate & REITs": 113,
-      "Earnings & Results": 168,
-      "Tech & Fintech": 263
+      "Stock Market & Equities": 350,
+      "Macro & Economy": 306,
+      "Investment Banking & Deals": 273,
+      "Real Estate & REITs": 136,
+      "Earnings & Results": 183,
+      "Tech & Fintech": 287
     }
   },
   {
