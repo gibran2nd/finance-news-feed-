@@ -2,7 +2,7 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-02T12:00:34.760916+00:00",
+    "generated": "2026-12-02T15:00:33.617544+00:00",
     "bullets": [
       {
         "headline": "Warren Buffett, \u2018Oracle\u2019 to Legions of Investors, Dies at 96",
@@ -17,22 +17,22 @@
         "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
       },
       {
-        "headline": "Nvidia\u2019s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
-        "source": "AP",
-        "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
-      },
-      {
-        "headline": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
+        "headline": "Nvidia's Huang boosts stocks but AI benefits are years away, CIO says",
         "source": "Reuters",
-        "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5"
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EU3VaS3V6Q093VG52RGFkOGNNQ1RkTEpSNHNZVUhaeGVnRnEyZnl6Q3dBWWRBMFBYMEZaYVdRblZYeElfYzlIb2pPLWE5QTJVTUlTU3U0QkhENG9qRE4xa3REOFdqb0E?oc=5"
       },
       {
-        "headline": "Nigeria's Dangote refinery stock soars in debut after record Africa IPO",
-        "source": "Quartz",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MWjVlZDVPcGxaQnBQa09jNy01ZHcya2pMMVpkTnpHNWlyeE1oTG5nOEljNXRIV055ZTh2TG5QRURvSHhsLWpleGQ3S3lUQmZXTlBoVXJua3JiNGFyQWJnR2dScG9nTXlVNXd4WnZ5bW5xamRrTXd6dg?oc=5"
+        "headline": "Bloom Energy\u2019s stock is surging as investors cheer a possible SpaceX deal",
+        "source": "MarketWatch",
+        "section": "Tech & Fintech",
+        "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories"
+      },
+      {
+        "headline": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing",
+        "source": "FT",
+        "section": "Tech & Fintech",
+        "link": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1"
       },
       {
         "headline": "German inflation slows slightly in November",
@@ -41,10 +41,10 @@
         "link": "https://www.investing.com/news/economy-news/german-inflation-slows-slightly-in-november-5056008"
       },
       {
-        "headline": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-        "source": "TechCrunch",
-        "section": "Tech & Fintech",
-        "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+        "headline": "JPMorgan's chief climate advisor says CRE investors are now worried about 'events they've never seen before'",
+        "source": "CNBC",
+        "section": "Stock Market & Equities",
+        "link": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html"
       },
       {
         "headline": "Axia to take Plaza Retail REIT private in C$1.3bn deal",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 510,
-      "Macro & Economy": 408,
-      "Investment Banking & Deals": 390,
-      "Real Estate & REITs": 178,
-      "Earnings & Results": 281,
-      "Tech & Fintech": 388
+      "Stock Market & Equities": 552,
+      "Macro & Economy": 434,
+      "Investment Banking & Deals": 438,
+      "Real Estate & REITs": 192,
+      "Earnings & Results": 326,
+      "Tech & Fintech": 427
     }
   },
   {
