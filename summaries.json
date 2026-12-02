@@ -2,7 +2,7 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-02T18:00:33.132710+00:00",
+    "generated": "2026-12-02T22:00:30.312991+00:00",
     "bullets": [
       {
         "headline": "Warren Buffett, \u2018Oracle\u2019 to Legions of Investors, Dies at 96",
@@ -17,22 +17,22 @@
         "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
       },
       {
+        "headline": "Salesforce Inc earnings beat by $0.69, revenue topped estimates",
+        "source": "Investing.com",
+        "section": "Earnings & Results",
+        "link": "https://www.investing.com/news/earnings/salesforce-inc-earnings-beat-by-069-revenue-topped-estimates-5062555"
+      },
+      {
         "headline": "German inflation eases slightly in November on slower energy price rises",
         "source": "Reuters",
         "section": "Macro & Economy",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZlEya2pIWDNkR2c0VnRidkEyU3FJQTBZZF9CWlJsUEhzQ0RzVExRY3ZoRFR3aWJUWU80bm1NSGk3Y0dVS0pKdXJCbXNpeVFTTTRnTmwyUjdmVWJ5X2lDcGFwbDA0cDFCV1FudkwyMEZPNzdVdVhCb0FoMF84Y2ZmSkY0aTl3Y1cwYkJrS1ViX3dITW5xNEE?oc=5"
       },
       {
-        "headline": "Nvidia\u2019s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
-        "source": "AP",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5"
-      },
-      {
-        "headline": "Warren Buffett dies at 96, what it means for Berkshire housing units",
-        "source": "HousingWire",
-        "section": "Stock Market & Equities",
-        "link": "https://www.housingwire.com/articles/warren-buffett-dies-96-berkshire/"
+        "headline": "Nvidia\u2019s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
+        "source": "CoinDesk",
+        "section": "Tech & Fintech",
+        "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting"
       },
       {
         "headline": "Nigeria's Dangote eyes world's biggest refinery after historic IPO",
@@ -41,25 +41,25 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVl9GR0RTQnBKNldxSWMzMW1oYk1CSU9mWEFIX2k1dF91dWpvN1lwbWtESy15MmpsS0ZKYWhUM1BqOU9xNXhFODJuZDBlU0o4am11dlVmSTRaN1NJdnN3Y3ZmM3FUYmdvU0JIbC1DQzVGU0lUSUpZUjd6N19DdGV4YmYxUmpzTE92SVpsSlplNA?oc=5"
       },
       {
-        "headline": "South Korea November exports double to record on chip boom",
-        "source": "Investing.com",
-        "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202"
-      },
-      {
         "headline": "SpaceX and Tesla Get Closer to a Merger",
         "source": "WSJ",
         "section": "Investment Banking & Deals",
         "link": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main"
+      },
+      {
+        "headline": "AI boom boosts South Korea\u2019s annual exports to $1tn for first time",
+        "source": "FT",
+        "section": "Macro & Economy",
+        "link": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 591,
-      "Macro & Economy": 450,
-      "Investment Banking & Deals": 479,
-      "Real Estate & REITs": 217,
-      "Earnings & Results": 351,
-      "Tech & Fintech": 473
+      "Stock Market & Equities": 623,
+      "Macro & Economy": 457,
+      "Investment Banking & Deals": 510,
+      "Real Estate & REITs": 247,
+      "Earnings & Results": 384,
+      "Tech & Fintech": 515
     }
   },
   {
