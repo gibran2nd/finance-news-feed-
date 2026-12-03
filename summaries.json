@@ -2,8 +2,14 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-03T01:00:34.996700+00:00",
+    "generated": "2026-12-03T12:00:35.870262+00:00",
     "bullets": [
+      {
+        "headline": "India's Razorpay files updated draft papers for $290.4 million IPO",
+        "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSmVHc04tSHlJMk5FWVFPM2V2Q09SSHJNMDE1dDhKLXA4akVVR2ZSZ3lqTUYyZDNhdzl1alZGdWJHZmxPYWt4T0FoMXlOTkRtZFNlcllZWFVCUU90SXdjbTNqT0xlUjY4QXBTQlBkNjlncGRudmhWdlF5RUhDS01QcXhSTDdIVFJ6bDhyaDJWSzZtWlFkRXA4YmJIY3ZkZEJ2cWtWOFRBXzBsUm8?oc=5"
+      },
       {
         "headline": "Warren Buffett, \u2018Oracle\u2019 to Legions of Investors, Dies at 96",
         "source": "Bloomberg",
@@ -11,28 +17,22 @@
         "link": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
       },
       {
-        "headline": "Anthropic gives the encryption industry a scare. What investors need to know",
+        "headline": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
         "source": "CNBC",
-        "section": "Stock Market & Equities",
-        "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+        "section": "Tech & Fintech",
+        "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
       },
       {
-        "headline": "Salesforce shares slide on weaker-than-expected revenue forecast",
-        "source": "Reuters",
-        "section": "Earnings & Results",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWk1Qi1ybDlaQURqRWYtbTI2NWdyNGRtN09hUGtoTjVjckExR0d4VklGc0hIbEZLMTFVbTdUREptS2NNLWNZUUhJVFZLaEtzOXY5SE9jQUdZU1c0MGg2Ymk4TndpWFR5NjRKS2E0UWZ6M25ZbDJ2RHNlWkdrZ2M2Y19EZW5mbnBSQ0dGTkZrVENCM0FwUkFUdHAxMjUzQXFRUEZaTlQzRkVRUQ?oc=5"
+        "headline": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+        "source": "AP",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1N3ck82cVZJTDlLbndKdDdpZDdnX2V0QUxZaURSa0ZtejZiNlR5UF9Jck01cWlxMWJyX285TTFOYU5LWk95TTB1MGh6LWkzUG9UeUZPX2hGRWpQUnFQazJGS0NMc0R3Nm5vNmhwcTJXVldzWU12R1A5dzVLU1dza3dpNzVpT0p1NzJOWGs2bE40Y1hqTEI3ZHNHSElBQTY1VkUw?oc=5"
       },
       {
         "headline": "South Korea\u2019s Inflation Eases in November",
         "source": "WSJ",
         "section": "Macro & Economy",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcE4wU1dMMmdoNUFPZVRwSmFFcTNkQVc1bDgtSG0xQWp5c1J5TmJ1M2tIVlF4aG1YeXJROHBCeFZKeHFzMUVWYThBbHN2SjNNUW8ycTZIMnc4MXo0VDJwU3pFR21adkY2QkQzcTQxeGp0RjFrNFBlTDZiNlZCSkhCS0NEbw?oc=5"
-      },
-      {
-        "headline": "Nvidia\u2019s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-        "source": "CoinDesk",
-        "section": "Tech & Fintech",
-        "link": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting"
       },
       {
         "headline": "Nigeria's Dangote eyes world's biggest refinery after historic IPO",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 665,
-      "Macro & Economy": 474,
-      "Investment Banking & Deals": 535,
-      "Real Estate & REITs": 251,
-      "Earnings & Results": 408,
-      "Tech & Fintech": 522
+      "Stock Market & Equities": 726,
+      "Macro & Economy": 522,
+      "Investment Banking & Deals": 621,
+      "Real Estate & REITs": 260,
+      "Earnings & Results": 432,
+      "Tech & Fintech": 564
     }
   },
   {
