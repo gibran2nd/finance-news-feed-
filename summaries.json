@@ -2,7 +2,7 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-04T20:15:59.161809+00:00",
+    "generated": "2026-12-04T22:00:35.907636+00:00",
     "bullets": [
       {
         "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
@@ -29,6 +29,12 @@
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX2ZMOFNUZ3V2cmFVVjRXV0Vnakk4ZXVmSDVqbUdDTWZnTENUa2pSd1lBV1p1NnBCWlRLa3U5MlZRLVBOS0c4NG9meWlyS0JsVTBTM2lNLWlDZlN0UENwbG1UaEgxSjVMTjRjeEFWT1RET19rUnN2a01YU1VVS0YxQmdReXVqVlJJWnhGTjJwVHROVllabnV0NWxHbkZabmZYWlU5VXlZTDQ?oc=5"
       },
       {
+        "headline": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+        "source": "CoinDesk",
+        "section": "Earnings & Results",
+        "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"
+      },
+      {
         "headline": "Tesla\u2019s Expensive Stock Means SpaceX Risks Overpaying in Merger",
         "source": "Bloomberg",
         "section": "Investment Banking & Deals",
@@ -41,25 +47,19 @@
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUdzUVRlUHYwa3lJbmhPYmZmOWk3R3p5Q3Fyd0szM0VpcjhUVE9vYjZzUFZoQmMtZ2prT2RfckcwYjZQMURTNHRxTkVvWjdFd05LYTNjNl9TX3ZaOV9rUHVnOVFmUE1LdXl2SGxfUUdJYktZNEZnNFpMMTBOVEJkNU9NTjF6cWFV?oc=5"
       },
       {
-        "headline": "Amazon To Spend $2B On New Development To Grow Satellite Business",
-        "source": "Bisnow",
+        "headline": "Trump says Fed chair Warsh called him ahead of rate decision",
+        "source": "Investing.com",
         "section": "Macro & Economy",
-        "link": "https://www.bisnow.com/news/national/construction-development/amazon-unveils-nearly-2b-satellite-business-expansion-in-seattle-region"
-      },
-      {
-        "headline": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-        "source": "CoinDesk",
-        "section": "Earnings & Results",
-        "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"
+        "link": "https://www.investing.com/news/economy-news/trump-says-fed-chair-warsh-called-him-ahead-of-rate-decision-5065577"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 1031,
-      "Macro & Economy": 724,
-      "Investment Banking & Deals": 883,
-      "Real Estate & REITs": 396,
-      "Earnings & Results": 624,
-      "Tech & Fintech": 848
+      "Stock Market & Equities": 1051,
+      "Macro & Economy": 730,
+      "Investment Banking & Deals": 901,
+      "Real Estate & REITs": 413,
+      "Earnings & Results": 627,
+      "Tech & Fintech": 861
     }
   },
   {
