@@ -2,25 +2,31 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-04T15:00:35.445933+00:00",
+    "generated": "2026-12-04T18:00:36.112307+00:00",
     "bullets": [
       {
-        "headline": "How the U.S. crackdown on China is reshaping the market for Nvidia\u2019s chips",
+        "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
         "source": "CNBC",
-        "section": "Tech & Fintech",
-        "link": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
-      },
-      {
-        "headline": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
-        "source": "Reuters",
         "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5"
+        "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
       },
       {
-        "headline": "Dangote Refinery Shares Jump 19.81% in Landmark IPO Debut",
-        "source": "Serrari Group",
+        "headline": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
+        "source": "TechCrunch",
+        "section": "Tech & Fintech",
+        "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+      },
+      {
+        "headline": "Nigeria's Dangote refinery shares briefly fall back to near IPO price",
+        "source": "Reuters",
         "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdnB0VnJERjJneXY5bGNtc1pUMndNcnVPMHZIS2lSeXlJaHE2M2tTaU4wRnhtanpRMWlUc3VpeVFIVjhFYTY5OXYtSjV5dzQ4UEJZYzJmRlpyeXh1eWlqeFF0dnFuajVvdFNNMDFBNXFLaXBCWUhFWnRMQ3ZPc1o0b3laN01nb0N3SVE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnBQX0ZVRmRxVjZYeWRjZlYtV1pnd1dGdnVHOFF5d2tSbUZibnJLYnZYNXJNT3F3VERSblAtaXZ6QnE5SDZRM1ZXeGxHV21obUZGWGt2dXFESjF0N1ZDXzFHMk9rYjUzTFpjM3R4UWNkc0pHazFZVHQxdXN1VWlMZi1LcHZBOGsyTWk0dkE0MnVxWkVxOHFTZ2E5VWxxMV9ZZE5wa0NCZnAxNEpFYktRSTU0VEtzbjU2SVk2ODk2eUFDY2M?oc=5"
+      },
+      {
+        "headline": "Inox Clean Energy files DRHP for Rs 100 billion IPO",
+        "source": "Indian Infrastructure Magazine",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX2ZMOFNUZ3V2cmFVVjRXV0Vnakk4ZXVmSDVqbUdDTWZnTENUa2pSd1lBV1p1NnBCWlRLa3U5MlZRLVBOS0c4NG9meWlyS0JsVTBTM2lNLWlDZlN0UENwbG1UaEgxSjVMTjRjeEFWT1RET19rUnN2a01YU1VVS0YxQmdReXVqVlJJWnhGTjJwVHROVllabnV0NWxHbkZabmZYWlU5VXlZTDQ?oc=5"
       },
       {
         "headline": "Tesla\u2019s Expensive Stock Means SpaceX Risks Overpaying in Merger",
@@ -45,21 +51,15 @@
         "source": "Investing.com",
         "section": "Macro & Economy",
         "link": "https://www.investing.com/news/economy-news/trump-says-fed-chair-warsh-called-him-ahead-of-rate-decision-5065577"
-      },
-      {
-        "headline": "Warren Buffett, the \u2018Oracle of Omaha,\u2019 Dies at 96",
-        "source": "WSJ",
-        "section": "Stock Market & Equities",
-        "link": "https://www.wsj.com/finance/investing/warren-buffett-tribute-video-20c6dc84?mod=rss_markets_main"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 978,
-      "Macro & Economy": 689,
-      "Investment Banking & Deals": 820,
-      "Real Estate & REITs": 356,
-      "Earnings & Results": 609,
-      "Tech & Fintech": 801
+      "Stock Market & Equities": 1005,
+      "Macro & Economy": 712,
+      "Investment Banking & Deals": 855,
+      "Real Estate & REITs": 373,
+      "Earnings & Results": 616,
+      "Tech & Fintech": 827
     }
   },
   {
