@@ -2,13 +2,19 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-05T19:50:23.315229+00:00",
+    "generated": "2026-12-05T23:00:26.672631+00:00",
     "bullets": [
       {
         "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
         "source": "CNBC",
         "section": "Stock Market & Equities",
         "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+      },
+      {
+        "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+        "source": "TechCrunch",
+        "section": "Stock Market & Equities",
+        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
       },
       {
         "headline": "Razorpay files updated papers for IPO, Tiger Global, Ribbit, Mastercard among selling shareholders",
@@ -23,22 +29,10 @@
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPR0liMmhFVFl3ZGotblM0akxfTnM4T3dDNWZiQ2FHZjdDV1Z3azVQZjV5ckxHRWdHc1EtQVZ5TE5RNVVfLS1NQlRMalY1M2xFRklJbUlXdlVHcmVGaWYzaXRxalVVbjBqV0xhanNHZHZ5MERzc0lud29BQ2xfNmZKbERSN3EyLWpFWXJjbEhQUUE2UFFqcFdvSjZEamJJbzRVb0dzMVg1UWh4UnFiNmRaSkNhZGtadTdoYTBBSjlwak5tc094RnVOZF9qcDdMVEU?oc=5"
       },
       {
-        "headline": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-        "source": "CoinDesk",
-        "section": "Earnings & Results",
-        "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"
-      },
-      {
         "headline": "Warren Buffett dies at 96, what it means for Berkshire housing units",
         "source": "HousingWire",
         "section": "Stock Market & Equities",
         "link": "https://www.housingwire.com/articles/warren-buffett-dies-96-berkshire/"
-      },
-      {
-        "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-        "source": "TechCrunch",
-        "section": "Tech & Fintech",
-        "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
       },
       {
         "headline": "The U.S. labor market has settled into an unusual state. Nearly everyone who wants a job has one, but workers are holding on to those jobs for longer and job openings are hard to come by.",
@@ -51,15 +45,21 @@
         "source": "Bloomberg",
         "section": "Investment Banking & Deals",
         "link": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-s-expensive-stock-means-spacex-risks-overpaying-in-merger"
+      },
+      {
+        "headline": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0%",
+        "source": "Investing.com",
+        "section": "Macro & Economy",
+        "link": "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 1144,
-      "Macro & Economy": 763,
-      "Investment Banking & Deals": 1005,
-      "Real Estate & REITs": 436,
-      "Earnings & Results": 667,
-      "Tech & Fintech": 927
+      "Stock Market & Equities": 1155,
+      "Macro & Economy": 772,
+      "Investment Banking & Deals": 1034,
+      "Real Estate & REITs": 442,
+      "Earnings & Results": 679,
+      "Tech & Fintech": 942
     }
   },
   {
