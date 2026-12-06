@@ -2,25 +2,25 @@
   {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
-    "generated": "2026-12-06T14:00:29.257806+00:00",
+    "generated": "2026-12-06T19:50:44.547617+00:00",
     "bullets": [
       {
-        "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+        "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
         "source": "CNBC",
-        "section": "Stock Market & Equities",
-        "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
-      },
-      {
-        "headline": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
-        "source": "TechCrunch",
         "section": "Tech & Fintech",
-        "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+        "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
       },
       {
-        "headline": "Nigeria's Dangote refinery shares briefly fall back to near IPO price",
+        "headline": "Anthropic secures Nasdaq 100 spot after volatile post-IPO ride",
         "source": "Reuters",
         "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRnBQX0ZVRmRxVjZYeWRjZlYtV1pnd1dGdnVHOFF5d2tSbUZibnJLYnZYNXJNT3F3VERSblAtaXZ6QnE5SDZRM1ZXeGxHV21obUZGWGt2dXFESjF0N1ZDXzFHMk9rYjUzTFpjM3R4UWNkc0pHazFZVHQxdXN1VWlMZi1LcHZBOGsyTWk0dkE0MnVxWkVxOHFTZ2E5VWxxMV9ZZE5wa0NCZnAxNEpFYktRSTU0VEtzbjU2SVk2ODk2eUFDY2M?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5"
+      },
+      {
+        "headline": "Dangote Refinery Shares Retreat 10% After Strong Nigerian Exchange Debut, Remain Above IPO Price",
+        "source": "Trendsnafrica",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQTBBTDh2bUhRNk9NRjEwdUVUYVYySVVDR1ZqR1IwalRud0lKRkxhX0gxbUpWcUpKaWxnNUU2YWJ2bjlabEpFckxFR1lZaG9tVTR5OHR4Zm5yc1hpek1xYTBzSHJDWm5TNk5ETmlxX0xuTU9vNXBwcFJWZXkyZ3JyU2M3U01RUG5mMGowSDRyaDRld1o0czlzTmw5R0FxV1NUM3FlRlJILXpFNnlLS3pnZm9vQTA2MHl4X3FDUUp30gHGAUFVX3lxTE4zYjBnSl9odkhvWmNvY3ZhRGNKUGJMcHlIMm9ZbU11SHkxWl93SFZLajFEWHA3M3R1QUFCSW5lbElLSTdiNUVvazUwRHotQnJnR1JjYUxPUTJKdFJFZUd6RlV6MWNETVFISkRrRzZMYXBVUVlwbTJaRkhYTFlseVRRUFF5bFJZWmFIOEtMMjRKaUhva29VQVl4b3Z0Z1k1UGhnSi1CUXpsY2VXUjZRY0NJczByUlkwdjItbXNIa0p2UWU0amctdw?oc=5"
       },
       {
         "headline": "Razorpay files updated papers for IPO, Tiger Global, Ribbit, Mastercard among selling shareholders",
@@ -35,12 +35,6 @@
         "link": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
       },
       {
-        "headline": "OpenAI revenue said to fall short of target, sparking global AI selloff",
-        "source": "CoinDesk",
-        "section": "Earnings & Results",
-        "link": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff"
-      },
-      {
         "headline": "Warren Buffett dies at 96, what it means for Berkshire housing units",
         "source": "HousingWire",
         "section": "Stock Market & Equities",
@@ -51,15 +45,21 @@
         "source": "WSJ",
         "section": "Tech & Fintech",
         "link": "https://www.wsj.com/economy/jobs/why-a-stable-job-market-feels-so-frustrating-ea2d5b23?mod=rss_socialeconomyfeed"
+      },
+      {
+        "headline": "Tesla\u2019s annual meeting covers everything under the sun \u2014 except what investors care about most",
+        "source": "MarketWatch",
+        "section": "Investment Banking & Deals",
+        "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 1199,
-      "Macro & Economy": 797,
-      "Investment Banking & Deals": 1111,
-      "Real Estate & REITs": 457,
-      "Earnings & Results": 710,
-      "Tech & Fintech": 976
+      "Stock Market & Equities": 1218,
+      "Macro & Economy": 807,
+      "Investment Banking & Deals": 1164,
+      "Real Estate & REITs": 463,
+      "Earnings & Results": 718,
+      "Tech & Fintech": 1006
     }
   },
   {
