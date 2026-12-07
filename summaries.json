@@ -1,5 +1,68 @@
 [
   {
+    "week": "2026-W50",
+    "label": "Week of December 7\u201311, 2026",
+    "generated": "2026-12-07T12:00:35.200147+00:00",
+    "bullets": [
+      {
+        "headline": "Tesla, SpaceX call off merger talks after valuation deadlock",
+        "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
+      },
+      {
+        "headline": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+        "source": "WSJ",
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c?mod=rss_markets_main"
+      },
+      {
+        "headline": "Why Taiwan stocks are crashing 5% as Nvidia\u2019s crisis takes a dangerous turn",
+        "source": "TradingView",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHBTOVpqcTA5RkszQmJGSjVtbU03TTZqcExYMnptR2FzeG9CamhTS2hMZzlISFAxLUtNN0o5ZHgzcHJYc0hPTVlkZnU4cWpjMnhYWXRzenl1a0VqZXNiTTVONlFGMFZOM1JjamJ1VFNfYlYtVTM2SG1kVHB4T2VjWG5EcmszQTBWLWZYVW9UTGh3ODU0cUJlc0NfbkdYcVN0M29xVjJ4SWFlMUtJRGJGZ2s5YVRUTFo4WndsV213U1RFTzJOYi02THp2Yw?oc=5"
+      },
+      {
+        "headline": "Wall Street Enters a New Sleepless Era",
+        "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era"
+      },
+      {
+        "headline": "Clearlake Set to Sell Stake to Hunter Point",
+        "source": "Wisevoter",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGxuUHRPSTA4XzlkdjJQeFQ5MkZHeDFLOXRFNEVNSFJPaGNqc2NDQTJzbTFuSjZxZlVTWVBVdWRTMlAwNktsc0tDTDE5dWFkZG9ncXBaTnljZEM1Tk5tV19OVTFTOHhHQ2lRUmRJMjRSX1RlMUV2aklESGYyMkc0emc0SHRMQkRmbnpJ?oc=5"
+      },
+      {
+        "headline": "Standard Chartered restores digital banking services in some countries after outage",
+        "source": "Reuters",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5"
+      },
+      {
+        "headline": "German Factory Orders Unexpectedly Sink on Cars, Machinery",
+        "source": "Bloomberg",
+        "section": "Macro & Economy",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/german-factory-orders-unexpectedly-sink-on-cars-machinery"
+      },
+      {
+        "headline": "China Vows Support for Stocks, Property as Xi Turns Cautious",
+        "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo"
+      }
+    ],
+    "section_counts": {
+      "Stock Market & Equities": 84,
+      "Macro & Economy": 65,
+      "Investment Banking & Deals": 57,
+      "Real Estate & REITs": 18,
+      "Earnings & Results": 24,
+      "Tech & Fintech": 67
+    }
+  },
+  {
     "week": "2026-W49",
     "label": "Week of November 30 \u2013 December 4, 2026",
     "generated": "2026-12-06T23:00:31.105560+00:00",
