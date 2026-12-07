@@ -2,7 +2,7 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-07T15:00:34.780591+00:00",
+    "generated": "2026-12-07T18:00:33.116378+00:00",
     "bullets": [
       {
         "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -11,22 +11,28 @@
         "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
       },
       {
-        "headline": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
+        "headline": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+        "source": "Bloomberg",
+        "section": "Tech & Fintech",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs"
+      },
+      {
+        "headline": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
         "source": "WSJ",
         "section": "Stock Market & Equities",
-        "link": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main"
+        "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c?mod=rss_markets_main"
       },
       {
-        "headline": "Wall Street begins 23-hour trading",
-        "source": "FT",
-        "section": "Stock Market & Equities",
-        "link": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
+        "headline": "New York Times to buy film community platform Letterboxd for $330 million",
+        "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0Z0NUdJRjFFdEVob0VUWTZKYzViNHJvcUgydFZiS0dVbk1tMTRtbGNGblloNV9udG54aklPU2dVcDllaEF6Nkw2cWtSanMyY05Ua2kyRmtzTUFveU11b0xWVlFPdVpCNjQya0s0R0JEY1czQkJFTk1BcFJ4ZVhPNjBEbDZ0dmgwN3dBTW5DbkhNUnExbXFfS0c2cUwzZ0Q0ZGoxX1BRWU5qXzJTVWxSZWl5VWlFOFhocHJiVg?oc=5"
       },
       {
-        "headline": "Samsung\u2019s US$15 bil deal sprinkles year-end magic on Korea M&A",
-        "source": "The Edge Singapore",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUV4eEJETUJaYlNNZTBWWS1MQl9Nd3FIY3o4eU5BZzQ0R1hfRWdRRW9NY3RDVHcyTGxySXc5RVk3YnJrY1RpOTFmaW4taHg0d1o0V2c4MWRPMUF1cUVBUzZmX0N0NWxZWkpUd1o5enpTdzJiSnZIT0ZBYTFsRE5CV0xGMWtEYlgxNjVQNkI0MVctNWRHcWN5QU5DVkRpdw?oc=5"
+        "headline": "Mexico hikes minimum wage for 2027 despite inflation concerns",
+        "source": "Investing.com",
+        "section": "Macro & Economy",
+        "link": "https://www.investing.com/news/economy-news/mexico-announces-105-minimum-wage-increase-for-2027-5071221"
       },
       {
         "headline": "US private equity group Clearlake to sell stake to Hunter Point Capital - FT",
@@ -35,31 +41,25 @@
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd1lYMnExQjNxaTdLR1B1c0hCaGZucEhuZ1JyVVRnV0Nab01NbGl3Y3FkaUpMM2pQZWkyLVBRWnFuR0phcW9XaHNrdkF4OVF1Z3NYTzlvYVVhUjZhZkRXcGtWb29YV3YzbGgtS3RGNVgwbDNyWjRDWlZESlhublZfdE9XU0VDZmd5QUQ1OExzZkctLWFjR2pMaWM4VWhrSlFvaHBFQjhPM0JETmllZGxUdDJiMFhYVHN1bE41T2J6ZTJpeDYyRkwySTlLazItWDBsTFFmbERFQ3FfenVV?oc=5"
       },
       {
-        "headline": "Accenture Terminates Americas CEO Over Personal Relationship",
-        "source": "Bloomberg",
-        "section": "Tech & Fintech",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-07/accenture-terminates-americas-ceo-over-personal-relationship"
-      },
-      {
-        "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
-        "source": "Reuters",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5"
-      },
-      {
-        "headline": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
-        "source": "Reuters",
+        "headline": "Next ECB president vows to \u2018act decisively\u2019 in event of bond market turmoil",
+        "source": "FT",
         "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFNXZTJ2VlZ0di1jbE9BbExOT1FhOHJBUzBDazlGU1h6dkd2SVNFb0xPcVh2T0JhaWMwcktiMk1YNXJpQlVYcUhwT3hOSUZGMnYtSkVXZzZ3NEc3UXJBUkJuVmdBSDQzRUlfU3RkYWtHcnBSTGY3VGhSMDNTUmpnUXFyRU1jSTZUekYtOVRIVTVCRjFPdDJXSWtZckF2TXRNalN1UmhTWHlYUnQ0MUE4QVdXdlFQSlFSNGkw?oc=5"
+        "link": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1"
+      },
+      {
+        "headline": "Samsung\u2019s US$15 bil deal sprinkles year-end magic on Korea M&A",
+        "source": "The Edge Singapore",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUV4eEJETUJaYlNNZTBWWS1MQl9Nd3FIY3o4eU5BZzQ0R1hfRWdRRW9NY3RDVHcyTGxySXc5RVk3YnJrY1RpOTFmaW4taHg0d1o0V2c4MWRPMUF1cUVBUzZmX0N0NWxZWkpUd1o5enpTdzJiSnZIT0ZBYTFsRE5CV0xGMWtEYlgxNjVQNkI0MVctNWRHcWN5QU5DVkRpdw?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 124,
-      "Macro & Economy": 99,
-      "Investment Banking & Deals": 96,
-      "Real Estate & REITs": 35,
-      "Earnings & Results": 43,
-      "Tech & Fintech": 110
+      "Stock Market & Equities": 156,
+      "Macro & Economy": 135,
+      "Investment Banking & Deals": 126,
+      "Real Estate & REITs": 53,
+      "Earnings & Results": 52,
+      "Tech & Fintech": 146
     }
   },
   {
