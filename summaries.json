@@ -2,31 +2,25 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-07T22:00:33.276712+00:00",
+    "generated": "2026-12-08T01:00:30.061909+00:00",
     "bullets": [
       {
-        "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
-        "source": "CNBC",
-        "section": "Investment Banking & Deals",
-        "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-      },
-      {
-        "headline": "Why Taiwan stocks are crashing 5% as Nvidia\u2019s crisis takes a dangerous turn",
-        "source": "TradingView",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZHBTOVpqcTA5RkszQmJGSjVtbU03TTZqcExYMnptR2FzeG9CamhTS2hMZzlISFAxLUtNN0o5ZHgzcHJYc0hPTVlkZnU4cWpjMnhYWXRzenl1a0VqZXNiTTVONlFGMFZOM1JjamJ1VFNfYlYtVTM2SG1kVHB4T2VjWG5EcmszQTBWLWZYVW9UTGh3ODU0cUJlc0NfbkdYcVN0M29xVjJ4SWFlMUtJRGJGZ2s5YVRUTFo4WndsV213U1RFTzJOYi02THp2Yw?oc=5"
-      },
-      {
-        "headline": "Tesla, SpaceX call off merger talks after valuation deadlock",
+        "headline": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
         "source": "Reuters",
         "section": "Investment Banking & Deals",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
       },
       {
-        "headline": "Wall Street Enters a New Sleepless Era",
+        "headline": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
         "source": "Bloomberg",
+        "section": "Tech & Fintech",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs"
+      },
+      {
+        "headline": "Asian Stocks Mixed as Wall Street Launches 23-Hour Trading",
+        "source": "WSJ",
         "section": "Stock Market & Equities",
-        "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era"
+        "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-wall-street-launches-23-hour-trading-07bf433c?mod=rss_markets_main"
       },
       {
         "headline": "Japans WHI Holdings Cancels IPO After Cyberattack, Scraps Planned $2.38 Billion Valuation",
@@ -41,25 +35,31 @@
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ25RWkRqQ2ZHSVJmRzhCU1hwY0t1azhWTzg1UE1nOEJiY29TcVZNZUpndHU2UG5mR3VqZ09VSGcxeDdDRVgwTmhqaUhvQ3gtYTB1LS0yZ2lzamVobXJGNU9nWXJFekh4Vnd0R3NSRVNmSnRYbnVSamkwbE0tcGgtWjZhdW03dWZtOUpHcE0zNXFjVWZ0TUw4R01rY2pYZw?oc=5"
       },
       {
-        "headline": "Mexico hikes minimum wage for 2027 despite inflation concerns",
-        "source": "Investing.com",
-        "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/mexico-announces-105-minimum-wage-increase-for-2027-5071221"
+        "headline": "China Vows Support for Stocks, Property as Xi Turns Cautious",
+        "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo"
       },
       {
-        "headline": "Australia's Northern Star rejects revised $25.9 billion Gold Fields takeover bid",
-        "source": "Reuters",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNYTHNpcThveUpzSHBfQkhCUnBwS2t0STFhN0hmNDJpQ3VMc2JRaHAzRHpWVUdpUG15eTg3Ujh5SWF0WjlBR1d0cHFrWVZsSzRpSkM0RFJRRXdOZWJhSHpORFFXTkwyZTEwS2ZVQVo1QnlZWU9RSXVSVE1SQkduOXpoakNmNnhKUGxJTVdIa1M0SVhPUVFEZzN5Rm5aZ2xJRGY3c1JpQ0czM0FQTkhZVXhlTC1uR2JDREE1ckY5RU5hODduTkZqc2N4ZlE?oc=5"
+        "headline": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+        "source": "MarketWatch",
+        "section": "Stock Market & Equities",
+        "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories"
+      },
+      {
+        "headline": "OpenAI and Other IPOs to Watch in 2027",
+        "source": "Barron's",
+        "section": "Tech & Fintech",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15SzhVT2JhaUlmc2l2X20tTDU5ODdMZWpvRUFkUzQ2dFFHajU5Um1HUkptbDdJQk5YS0hIZ2l1ZVdpVGxyVmgxWWJySjJLb0JmSUt3NHloMzBMWGRBT3doLXRoN0stRnJGZVM4?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 186,
-      "Macro & Economy": 160,
-      "Investment Banking & Deals": 146,
-      "Real Estate & REITs": 89,
-      "Earnings & Results": 64,
-      "Tech & Fintech": 179
+      "Stock Market & Equities": 217,
+      "Macro & Economy": 180,
+      "Investment Banking & Deals": 158,
+      "Real Estate & REITs": 97,
+      "Earnings & Results": 68,
+      "Tech & Fintech": 210
     }
   },
   {
