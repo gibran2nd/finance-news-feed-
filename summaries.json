@@ -2,13 +2,19 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-09T01:00:29.173021+00:00",
+    "generated": "2026-12-09T12:00:39.851463+00:00",
     "bullets": [
       {
         "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
         "source": "CNBC",
-        "section": "Tech & Fintech",
+        "section": "Stock Market & Equities",
         "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
+      },
+      {
+        "headline": "Wall Street's 23-hour trading era ramps up pressure on rivals",
+        "source": "Reuters",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5"
       },
       {
         "headline": "Potential SpaceX and Tesla Merger Is Called Off and It\u2019s Real Bad News for EV Maker",
@@ -17,49 +23,43 @@
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGlUOU9WM3B1aElCMWlPcGI4ckpQWi1GeUZjTExERTdvWjRSRE00cjZVSl9Jbk5vNnI0UXg2Z2loZVZhMnRVNjIzYkt4RVpYNUFUV3psNGNIZFdjNktUVTJtUGRCVDR4NmVaRmdoQU03OHVoZWZlMU44aUdQZnpDNEtvbWw?oc=5"
       },
       {
-        "headline": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-        "source": "Reuters",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
-      },
-      {
-        "headline": "US stock markets to launch overnight trading late Sunday",
+        "headline": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
         "source": "AP",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5"
-      },
-      {
-        "headline": "US trade deficit widens 15% as record imports signal drag on fourth-quarter growth",
-        "source": "Investing.com",
         "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/us-trade-deficit-widens-15-as-record-imports-signal-drag-on-fourthquarter-growth-5073799"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5"
       },
       {
-        "headline": "Canada Trade Surplus Narrows as US Aircraft Exports Fall",
-        "source": "Bloomberg",
-        "section": "Macro & Economy",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall"
-      },
-      {
-        "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-        "source": "CNBC",
+        "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
+        "source": "TechCrunch",
         "section": "Investment Banking & Deals",
-        "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+        "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
       },
       {
-        "headline": "Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year",
+        "headline": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
+        "source": "Bloomberg",
+        "section": "Investment Banking & Deals",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"
+      },
+      {
+        "headline": "Cybersecurity Stocks Have Their Own Vulnerabilities",
         "source": "WSJ",
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main"
+      },
+      {
+        "headline": "Gold trades steady as investors await Fed rate decision",
+        "source": "Reuters",
         "section": "Macro & Economy",
-        "link": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9?mod=rss_socialeconomyfeed"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 428,
-      "Macro & Economy": 342,
-      "Investment Banking & Deals": 284,
-      "Real Estate & REITs": 184,
-      "Earnings & Results": 211,
-      "Tech & Fintech": 361
+      "Stock Market & Equities": 489,
+      "Macro & Economy": 410,
+      "Investment Banking & Deals": 353,
+      "Real Estate & REITs": 201,
+      "Earnings & Results": 245,
+      "Tech & Fintech": 396
     }
   },
   {
