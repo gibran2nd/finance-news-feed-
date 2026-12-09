@@ -2,7 +2,7 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-08T23:02:26.483679+00:00",
+    "generated": "2026-12-09T01:00:29.173021+00:00",
     "bullets": [
       {
         "headline": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
@@ -11,10 +11,16 @@
         "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html"
       },
       {
-        "headline": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
-        "source": "MarketWatch",
+        "headline": "Potential SpaceX and Tesla Merger Is Called Off and It\u2019s Real Bad News for EV Maker",
+        "source": "Barron's",
         "section": "Stock Market & Equities",
-        "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGlUOU9WM3B1aElCMWlPcGI4ckpQWi1GeUZjTExERTdvWjRSRE00cjZVSl9Jbk5vNnI0UXg2Z2loZVZhMnRVNjIzYkt4RVpYNUFUV3psNGNIZFdjNktUVTJtUGRCVDR4NmVaRmdoQU03OHVoZWZlMU44aUdQZnpDNEtvbWw?oc=5"
+      },
+      {
+        "headline": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
+        "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
       },
       {
         "headline": "US stock markets to launch overnight trading late Sunday",
@@ -23,43 +29,37 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5"
       },
       {
-        "headline": "US trade deficit widens in October as imports surge to record high",
-        "source": "Reuters",
-        "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDR6cHVocXo1UGEzU0lIZ0tGdUY2RDhLV3hWS1Z6SnNWdngxZVZDc2xWYmFwUDZKZ2NCNVV0RHIxUEs4V093aDJQQzhGNE5meEhsNUthdTlsU3hPUWtUM2laaklsREhsYUloVHZyMUZWNlYxQkFoMDl2c2V5ZmR3eHg2YmZyUWZDM01LejE4ZGZsNUMtamdWTmZyN0kxaFg1MlIwMA?oc=5"
-      },
-      {
-        "headline": "Canada\u2019s trade surplus narrows in October, but stays strong on energy prices",
+        "headline": "US trade deficit widens 15% as record imports signal drag on fourth-quarter growth",
         "source": "Investing.com",
         "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/canadas-trade-surplus-narrows-in-october-but-stays-strong-on-energy-prices-5073741"
+        "link": "https://www.investing.com/news/economy-news/us-trade-deficit-widens-15-as-record-imports-signal-drag-on-fourthquarter-growth-5073799"
+      },
+      {
+        "headline": "Canada Trade Surplus Narrows as US Aircraft Exports Fall",
+        "source": "Bloomberg",
+        "section": "Macro & Economy",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall"
+      },
+      {
+        "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+        "source": "CNBC",
+        "section": "Investment Banking & Deals",
+        "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
       },
       {
         "headline": "Federal Reserve officials are set to raise interest rates by a quarter point Wednesday for the second time in three months, and a growing number of them think more increases will be needed next year",
         "source": "WSJ",
         "section": "Macro & Economy",
         "link": "https://www.wsj.com/economy/central-banking/fed-meeting-interest-rate-hike-0d2aefc9?mod=rss_socialeconomyfeed"
-      },
-      {
-        "headline": "Cinven explores stake sale amid flagship fundraise delay",
-        "source": "Financial News London",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS0hkNGFNMkJscWVOa0VvLW1oWDlyWlNka25qQkFXWml3MzVIaU5vMDh5NHhrSWR6dWNRd2lyemlQWmlYOW9IUVM5YlJUejZZci1XUi16S2VucGRoSnRINHB5N05fUndyN2tqYlh5MDBOaF9Nb245MzkxVG1PVEZEdVYzSFFtSk8yUkJjT1pQSC1sVk9LVUt0M3I2TU9KRlJX?oc=5"
-      },
-      {
-        "headline": "Mikael Dahl Leaves Citi for EQT Partners - PEI Private Equity",
-        "source": "PEI",
-        "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObXNRRC0zSkxtOUk0MUFRQnFBZEpNdFBMZHFmQjA2Wmlad0RvVURLZ0dYUXQ1OXFlMGJYNnNFX2R0dWxLWm5hMG90WHFBeGxZY0ZvMUNBYjBfMUdBdjYzYWdaOXQyWWZJWlpVaThjY0VfbGxRaFNOY1l3ZFl3MUx4QS1iUEpDRFItR2JEag?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 414,
-      "Macro & Economy": 332,
-      "Investment Banking & Deals": 277,
-      "Real Estate & REITs": 181,
-      "Earnings & Results": 204,
-      "Tech & Fintech": 350
+      "Stock Market & Equities": 428,
+      "Macro & Economy": 342,
+      "Investment Banking & Deals": 284,
+      "Real Estate & REITs": 184,
+      "Earnings & Results": 211,
+      "Tech & Fintech": 361
     }
   },
   {

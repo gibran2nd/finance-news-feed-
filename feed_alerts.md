@@ -1,3 +1,4 @@
 These news sources need attention:
 
-- **CoinDesk** (Tech & Fintech): HTTP 429, failing for 11 runs, last success 2026-12-06T23:00+00:00
+- **Federal Reserve** (Macro & Economy): stale, failing for 3 runs, last success 2026-12-08T18:00+00:00
+- **CoinDesk** (Tech & Fintech): HTTP 429, failing for 12 runs, last success 2026-12-06T23:00+00:00
