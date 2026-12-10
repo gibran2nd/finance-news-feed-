@@ -2,19 +2,19 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-10T18:00:31.748257+00:00",
+    "generated": "2026-12-10T22:00:39.906473+00:00",
     "bullets": [
       {
-        "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-        "source": "CNBC",
+        "headline": "Nvidia CEO Huang's salary cut to $1 a year",
+        "source": "Reuters",
         "section": "Stock Market & Equities",
-        "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5"
       },
       {
-        "headline": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
-        "source": "Reuters",
+        "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+        "source": "CNBC",
         "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5"
+        "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
       },
       {
         "headline": "Potential SpaceX and Tesla Merger Is Called Off and It\u2019s Real Bad News for EV Maker",
@@ -23,16 +23,22 @@
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGlUOU9WM3B1aElCMWlPcGI4ckpQWi1GeUZjTExERTdvWjRSRE00cjZVSl9Jbk5vNnI0UXg2Z2loZVZhMnRVNjIzYkt4RVpYNUFUV3psNGNIZFdjNktUVTJtUGRCVDR4NmVaRmdoQU03OHVoZWZlMU44aUdQZnpDNEtvbWw?oc=5"
       },
       {
-        "headline": "Broadcom earnings beat by $0.08, revenue topped estimates",
-        "source": "Investing.com",
+        "headline": "Broadcom\u2019s Forecast Tops Estimates in Sign of Further AI Inroads",
+        "source": "Bloomberg",
         "section": "Earnings & Results",
-        "link": "https://www.investing.com/news/earnings/broadcom-earnings-beat-by-008-revenue-topped-estimates-5077474"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5"
       },
       {
         "headline": "US stock markets to launch overnight trading late Sunday",
         "source": "AP",
         "section": "Stock Market & Equities",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZnRTRGpHZUN2TUhuQ3lmZWJuZ2FpTUNNMDh2cDRuRXVXTnUyNnh1NVJaMDU5WXJHbDZ5Wi1sWGRPVjdHR1c4MmYzaDMySDNDS0dseW1UZXM4Q0pqdkZrV2hLRFR3NGd0TWpacXFKenBhd0lJZWVhTGFHeDJKdWhoakJWRm1FR0NvLW41eno2SnR1TExDSVI1WXVR?oc=5"
+      },
+      {
+        "headline": "Bank regulators finalize Basel III capital rules, reshape incentives for mortgages",
+        "source": "HousingWire",
+        "section": "Macro & Economy",
+        "link": "https://www.housingwire.com/articles/regulators-capital-rules-mortgages/"
       },
       {
         "headline": "Lula needs to do much more to save the Brazilian Amazon",
@@ -45,21 +51,15 @@
         "source": "TechCrunch",
         "section": "Investment Banking & Deals",
         "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-      },
-      {
-        "headline": "Nscale Pauses Construction of a Major Data Center for Anthropic",
-        "source": "Bloomberg",
-        "section": "Tech & Fintech",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 816,
-      "Macro & Economy": 632,
-      "Investment Banking & Deals": 598,
-      "Real Estate & REITs": 324,
-      "Earnings & Results": 437,
-      "Tech & Fintech": 637
+      "Stock Market & Equities": 844,
+      "Macro & Economy": 651,
+      "Investment Banking & Deals": 611,
+      "Real Estate & REITs": 353,
+      "Earnings & Results": 466,
+      "Tech & Fintech": 673
     }
   },
   {
