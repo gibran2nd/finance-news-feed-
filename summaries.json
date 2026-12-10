@@ -2,25 +2,31 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-10T15:00:33.707954+00:00",
+    "generated": "2026-12-10T18:00:31.748257+00:00",
     "bullets": [
       {
-        "headline": "Nvidia CEO Huang's salary cut to $1 a year",
-        "source": "Reuters",
+        "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+        "source": "CNBC",
         "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5"
+        "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
       },
       {
-        "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-        "source": "CNBC",
+        "headline": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
+        "source": "Reuters",
         "section": "Investment Banking & Deals",
-        "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5"
       },
       {
         "headline": "Potential SpaceX and Tesla Merger Is Called Off and It\u2019s Real Bad News for EV Maker",
         "source": "Barron's",
         "section": "Stock Market & Equities",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGlUOU9WM3B1aElCMWlPcGI4ckpQWi1GeUZjTExERTdvWjRSRE00cjZVSl9Jbk5vNnI0UXg2Z2loZVZhMnRVNjIzYkt4RVpYNUFUV3psNGNIZFdjNktUVTJtUGRCVDR4NmVaRmdoQU03OHVoZWZlMU44aUdQZnpDNEtvbWw?oc=5"
+      },
+      {
+        "headline": "Broadcom earnings beat by $0.08, revenue topped estimates",
+        "source": "Investing.com",
+        "section": "Earnings & Results",
+        "link": "https://www.investing.com/news/earnings/broadcom-earnings-beat-by-008-revenue-topped-estimates-5077474"
       },
       {
         "headline": "US stock markets to launch overnight trading late Sunday",
@@ -35,31 +41,25 @@
         "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607"
       },
       {
-        "headline": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+        "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
         "source": "TechCrunch",
-        "section": "Tech & Fintech",
-        "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        "section": "Investment Banking & Deals",
+        "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
       },
       {
-        "headline": "Mortgage credit availability hits 4-year high in November",
-        "source": "HousingWire",
-        "section": "Real Estate & REITs",
-        "link": "https://www.housingwire.com/articles/mortgage-credit-availability-november-2/"
-      },
-      {
-        "headline": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
+        "headline": "Nscale Pauses Construction of a Major Data Center for Anthropic",
         "source": "Bloomberg",
-        "section": "Macro & Economy",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower"
+        "section": "Tech & Fintech",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 780,
-      "Macro & Economy": 611,
-      "Investment Banking & Deals": 581,
-      "Real Estate & REITs": 306,
-      "Earnings & Results": 425,
-      "Tech & Fintech": 607
+      "Stock Market & Equities": 816,
+      "Macro & Economy": 632,
+      "Investment Banking & Deals": 598,
+      "Real Estate & REITs": 324,
+      "Earnings & Results": 437,
+      "Tech & Fintech": 637
     }
   },
   {
