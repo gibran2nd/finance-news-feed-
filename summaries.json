@@ -2,19 +2,19 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-10T12:00:31.896007+00:00",
+    "generated": "2026-12-10T15:00:33.707954+00:00",
     "bullets": [
       {
-        "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-        "source": "CNBC",
+        "headline": "Nvidia CEO Huang's salary cut to $1 a year",
+        "source": "Reuters",
         "section": "Stock Market & Equities",
-        "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5"
       },
       {
-        "headline": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
-        "source": "Reuters",
+        "headline": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+        "source": "CNBC",
         "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5"
+        "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
       },
       {
         "headline": "Potential SpaceX and Tesla Merger Is Called Off and It\u2019s Real Bad News for EV Maker",
@@ -35,10 +35,10 @@
         "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607"
       },
       {
-        "headline": "Broadcom earnings beat by $0.08, revenue topped estimates",
-        "source": "Investing.com",
-        "section": "Earnings & Results",
-        "link": "https://www.investing.com/news/earnings/broadcom-earnings-beat-by-008-revenue-topped-estimates-5077474"
+        "headline": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+        "source": "TechCrunch",
+        "section": "Tech & Fintech",
+        "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
       },
       {
         "headline": "Mortgage credit availability hits 4-year high in November",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 736,
-      "Macro & Economy": 577,
-      "Investment Banking & Deals": 554,
-      "Real Estate & REITs": 292,
-      "Earnings & Results": 401,
-      "Tech & Fintech": 568
+      "Stock Market & Equities": 780,
+      "Macro & Economy": 611,
+      "Investment Banking & Deals": 581,
+      "Real Estate & REITs": 306,
+      "Earnings & Results": 425,
+      "Tech & Fintech": 607
     }
   },
   {
