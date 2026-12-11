@@ -1,4 +1,4 @@
 These news sources need attention:
 
-- **PE Hub search** (Investment Banking & Deals): empty, failing for 6 runs, last success 2026-12-10T02:20+00:00
-- **CoinDesk** (Tech & Fintech): HTTP 429, failing for 24 runs, last success 2026-12-06T23:00+00:00
+- **PE Hub search** (Investment Banking & Deals): empty, failing for 7 runs, last success 2026-12-10T02:20+00:00
+- **CoinDesk** (Tech & Fintech): HTTP 429, failing for 25 runs, last success 2026-12-06T23:00+00:00

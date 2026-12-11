@@ -2,7 +2,7 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-11T05:13:34.307428+00:00",
+    "generated": "2026-12-11T12:00:31.474627+00:00",
     "bullets": [
       {
         "headline": "Nvidia CEO Huang's salary cut to $1 a year",
@@ -21,12 +21,6 @@
         "source": "AP",
         "section": "Investment Banking & Deals",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjVhU2JVQ0RFbHpHZTVQQWRTcGZpU2hSY1NIc19qajl0SDFOZ1ZNWnNWendwZG5heXpHWnphaWVHdktlal9ZNzJrcThPRjNXNW5PS05malBJS3ROSjJCYzJUTEd1YWxTdnpFTjQ4bXFtdElkMHVVM19ySHRnZWhGVThsbkpuOHl2VmM3d1lTNUZodW5WSWJSNmNB?oc=5"
-      },
-      {
-        "headline": "Neocloud Company Pauses Work On Anthropic Data Center Project",
-        "source": "Bisnow",
-        "section": "Tech & Fintech",
-        "link": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project"
       },
       {
         "headline": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
@@ -51,15 +45,21 @@
         "source": "Investing.com",
         "section": "Macro & Economy",
         "link": "https://www.investing.com/news/economy-news/analysissplit-fed-vote-on-bank-capital-rules-could-make-them-a-democratic-target-5080151"
+      },
+      {
+        "headline": "Broadcom\u2019s Forecast Tops Estimates in Sign of Further AI Inroads",
+        "source": "Bloomberg",
+        "section": "Earnings & Results",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 903,
-      "Macro & Economy": 684,
-      "Investment Banking & Deals": 649,
-      "Real Estate & REITs": 369,
-      "Earnings & Results": 488,
-      "Tech & Fintech": 712
+      "Stock Market & Equities": 945,
+      "Macro & Economy": 712,
+      "Investment Banking & Deals": 697,
+      "Real Estate & REITs": 376,
+      "Earnings & Results": 505,
+      "Tech & Fintech": 743
     }
   },
   {
