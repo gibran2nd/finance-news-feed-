@@ -2,7 +2,7 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-11T18:00:32.539179+00:00",
+    "generated": "2026-12-11T22:00:34.112464+00:00",
     "bullets": [
       {
         "headline": "Nvidia CEO Huang's salary cut to $1 a year",
@@ -15,6 +15,12 @@
         "source": "CNBC",
         "section": "Investment Banking & Deals",
         "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+      },
+      {
+        "headline": "Neocloud Company Pauses Work On Anthropic Data Center Project",
+        "source": "Bisnow",
+        "section": "Tech & Fintech",
+        "link": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project"
       },
       {
         "headline": "Broadcom\u2019s Forecast Tops Estimates in Sign of Further AI Inroads",
@@ -35,12 +41,6 @@
         "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607"
       },
       {
-        "headline": "Neocloud Company Pauses Work On Anthropic Data Center Project",
-        "source": "Bisnow",
-        "section": "Tech & Fintech",
-        "link": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project"
-      },
-      {
         "headline": "Analysis-Split Fed vote on bank capital rules could make them a Democratic target",
         "source": "Investing.com",
         "section": "Macro & Economy",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 1007,
-      "Macro & Economy": 735,
-      "Investment Banking & Deals": 735,
-      "Real Estate & REITs": 397,
-      "Earnings & Results": 538,
-      "Tech & Fintech": 792
+      "Stock Market & Equities": 1031,
+      "Macro & Economy": 760,
+      "Investment Banking & Deals": 752,
+      "Real Estate & REITs": 428,
+      "Earnings & Results": 547,
+      "Tech & Fintech": 814
     }
   },
   {
