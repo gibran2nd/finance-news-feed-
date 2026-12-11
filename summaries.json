@@ -2,7 +2,7 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-11T01:00:32.163398+00:00",
+    "generated": "2026-12-11T05:13:34.307428+00:00",
     "bullets": [
       {
         "headline": "Nvidia CEO Huang's salary cut to $1 a year",
@@ -29,12 +29,6 @@
         "link": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project"
       },
       {
-        "headline": "Broadcom\u2019s Forecast Tops Estimates in Sign of Further AI Inroads",
-        "source": "Bloomberg",
-        "section": "Earnings & Results",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRnRCeG9lNm5zUktkS1d0VmJMX3c3Z1lPRkVUTlM5d1ZBWUxPQ25adUhXLThmSUtWZzRMLVlVNUlNTzRNNmRWQ253Z1ZqTEs1ekdNN1gtd28tVkJ1SnRIZWxCSTVVdjdhUmFwYlUtRWFHcVA4bHBOVzVCbWtweXB6TVl1Z3R3SW0zRE5wZ01XQ2YzQzdyUVhqREdBUDg3WW1RS0FYS3NHcVRjbUFFeGJiMTFtb3l6Zw?oc=5"
-      },
-      {
         "headline": "U.S. Stock Indexes Steady as 23-Hour Trade Arrives",
         "source": "WSJ",
         "section": "Stock Market & Equities",
@@ -51,15 +45,21 @@
         "source": "TechCrunch",
         "section": "Investment Banking & Deals",
         "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+      },
+      {
+        "headline": "Analysis-Split Fed vote on bank capital rules could make them a Democratic target",
+        "source": "Investing.com",
+        "section": "Macro & Economy",
+        "link": "https://www.investing.com/news/economy-news/analysissplit-fed-vote-on-bank-capital-rules-could-make-them-a-democratic-target-5080151"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 872,
-      "Macro & Economy": 668,
-      "Investment Banking & Deals": 618,
-      "Real Estate & REITs": 366,
-      "Earnings & Results": 479,
-      "Tech & Fintech": 700
+      "Stock Market & Equities": 903,
+      "Macro & Economy": 684,
+      "Investment Banking & Deals": 649,
+      "Real Estate & REITs": 369,
+      "Earnings & Results": 488,
+      "Tech & Fintech": 712
     }
   },
   {
