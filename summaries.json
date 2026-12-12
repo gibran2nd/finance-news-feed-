@@ -2,7 +2,7 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-12T01:00:28.306976+00:00",
+    "generated": "2026-12-12T05:01:47.164038+00:00",
     "bullets": [
       {
         "headline": "Nvidia CEO Huang's salary cut to $1 a year",
@@ -17,10 +17,10 @@
         "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
       },
       {
-        "headline": "Neocloud Company Pauses Work On Anthropic Data Center Project",
-        "source": "Bisnow",
-        "section": "Tech & Fintech",
-        "link": "https://www.bisnow.com/news/national/data-center-capital-markets/neocloud-company-pauses-work-on-anthropic-data-center-project"
+        "headline": "Stocks rise after Anthropic IPO pricing sets stage for blockbuster debut",
+        "source": "DD News",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVmRud0J0ZjZzMVV5aDFISnlIQUpYR25DQTVmUkZHU3RmNjVaR2EtdEpYNlZibkpUc2R5ZFluWGVTYjBTMXJjd29LclpaWkZTb2VSNl8wcmxtNVYtZVZZVlprSDVJcWg3QmJBRHQ3dk9Fb1hoclQxNHlPMmlWOUZXemZxaUNiUVdSTE1PMUhIc29UNXFBTXNyU0dQRTNidWs?oc=5"
       },
       {
         "headline": "Broadcom\u2019s Forecast Tops Estimates in Sign of Further AI Inroads",
@@ -41,25 +41,25 @@
         "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607"
       },
       {
+        "headline": "Trump Pressed Fed to Lower Rates in Email to Board",
+        "source": "WSJ",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFljSmFqTk9VU2xzdno2LXZJMlZReWpJd2FwRUtDOFh1eFk2SmZ6bnhqcWRiOFJxS1p5SVRpVnNzVzVhemFlX0IzNGhmX1JiOVR2cU85MGZycTdyRTRmQ01BZmVFVHUtaVctR1BidWY0enlxNDc5cmo1elZRQW9XWlN5N19SenNnSlA0S1pIRHhTZDA?oc=5"
+      },
+      {
         "headline": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
         "source": "DealBook",
         "section": "Stock Market & Equities",
         "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
-      },
-      {
-        "headline": "Mortgage credit availability hits 4-year high in November",
-        "source": "HousingWire",
-        "section": "Real Estate & REITs",
-        "link": "https://www.housingwire.com/articles/mortgage-credit-availability-november-2/"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 1044,
-      "Macro & Economy": 767,
-      "Investment Banking & Deals": 761,
-      "Real Estate & REITs": 432,
-      "Earnings & Results": 551,
-      "Tech & Fintech": 824
+      "Stock Market & Equities": 1050,
+      "Macro & Economy": 772,
+      "Investment Banking & Deals": 770,
+      "Real Estate & REITs": 434,
+      "Earnings & Results": 556,
+      "Tech & Fintech": 835
     }
   },
   {
