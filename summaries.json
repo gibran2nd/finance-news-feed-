@@ -2,7 +2,7 @@
   {
     "week": "2026-W50",
     "label": "Week of December 7\u201311, 2026",
-    "generated": "2026-12-11T22:00:34.112464+00:00",
+    "generated": "2026-12-12T01:00:28.306976+00:00",
     "bullets": [
       {
         "headline": "Nvidia CEO Huang's salary cut to $1 a year",
@@ -41,10 +41,10 @@
         "link": "https://www.ft.com/content/8ab3d901-fc07-4932-beac-461e5328a607"
       },
       {
-        "headline": "Analysis-Split Fed vote on bank capital rules could make them a Democratic target",
-        "source": "Investing.com",
-        "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/analysissplit-fed-vote-on-bank-capital-rules-could-make-them-a-democratic-target-5080151"
+        "headline": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+        "source": "DealBook",
+        "section": "Stock Market & Equities",
+        "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
       },
       {
         "headline": "Mortgage credit availability hits 4-year high in November",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 1031,
-      "Macro & Economy": 760,
-      "Investment Banking & Deals": 752,
-      "Real Estate & REITs": 428,
-      "Earnings & Results": 547,
-      "Tech & Fintech": 814
+      "Stock Market & Equities": 1044,
+      "Macro & Economy": 767,
+      "Investment Banking & Deals": 761,
+      "Real Estate & REITs": 432,
+      "Earnings & Results": 551,
+      "Tech & Fintech": 824
     }
   },
   {
