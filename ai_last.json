@@ -2,9 +2,9 @@
  "model": "claude-haiku-5-5",
  "calls": [],
  "errors": [
-  "merge_stories: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChxfQ2MSYjKcs2kyxL5wL, path: /v1/messages, type: authentication_error)",
-  "condense_summaries: AuthenticationError: 401 invalid x-api-key (request_id: req_011ChxfRB1sop7wFQLW8doC7, path: /v1/messages, type: authentication_error)"
+  "merge_stories: AuthenticationError: 401 invalid x-api-key (request_id: req_011Chy3i6RLABCH4RuKNxemN, path: /v1/messages, type: authentication_error)",
+  "condense_summaries: AuthenticationError: 401 invalid x-api-key (request_id: req_011Chy3iv8k1Xkjig21ybmaj, path: /v1/messages, type: authentication_error)"
  ],
- "generated": "2026-12-12T23:00+00:00",
+ "generated": "2026-12-13T03:53+00:00",
  "total_cost_usd": 0
 }
