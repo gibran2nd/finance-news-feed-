@@ -2,8 +2,32 @@
   {
     "week": "2026-W51",
     "label": "Week of December 14\u201318, 2026",
-    "generated": "2026-12-14T03:10:30.534302+00:00",
+    "generated": "2026-12-14T12:00:32.407368+00:00",
     "bullets": [
+      {
+        "headline": "Japan business mood hits 35-year high, cementing case for higher BOJ rates",
+        "source": "Reuters",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5"
+      },
+      {
+        "headline": "Rio Tinto Expects to Raise Iron Ore, Copper Output Next Year",
+        "source": "WSJ",
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main"
+      },
+      {
+        "headline": "Asian Stocks Start Week On Front Foot As Tech Leads Gains",
+        "source": "Barron's",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSmNscHZqRXRWZjBiVDg0RXVKQW9ES1hQUFg3MnpnZlJfTHlMUVF4SUplMnpPWmppMmxwOVJmTjV0YW02Vzcxek9MTGRQWGFEb2lVbUcybm1ZcTZVM2JUcjhBcTZKcWRhYXB4VEx3SS1xd3c3VjFRcjMzNDNUVFNWLWlTbzhmd09aU1NjbnBPS3J5bDJZNmZFbGEtTQ?oc=5"
+      },
+      {
+        "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+        "source": "CNBC",
+        "section": "Earnings & Results",
+        "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+      },
       {
         "headline": "Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal",
         "source": "Reuters",
@@ -11,19 +35,31 @@
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVh6aDZPSXFib1ZWYmNBZDZULXdFemhJUjdCQU5VUjdiQkU0M25qYjVENGZhaDN2bjh5NjJoSGFMY3o1S2J6VGhuaVhjMFRmMTJHTUxGOFdGaEUzRzlqWTB6Z0N5Vjkzd1dWb1BLU0ExUE9oNk05anRMYmxULTlZZWI0WVA1Y3ktTGJ6aHNsTEdsOV80QmYxbnZ1Xy1zZ1o4VF9LenU2V3djbHVCbFJN?oc=5"
       },
       {
-        "headline": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
-        "source": "FT",
-        "section": "Stock Market & Equities",
-        "link": "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1"
+        "headline": "ifo Institute cuts Germany\u2019s economic growth forecast \u2014 Tagesschau",
+        "source": "UA.NEWS",
+        "section": "Earnings & Results",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDJqWFFlQnF5U0JzUUR0eGdBNW05U0RQRmV0dTB2dV9waS1HMFV0cjYtTGsxUmQ0U2JURXFZTy16aEo1X0Q3WGd0UndDZmZPa2NhMVZyZjE4bFZfTldmbFNQaFU4LS1QQnBGNG96REtVZ1MtMHF5U09yaTJ2dlBlLVhXNWwwYV9pT2RYdjN2N2h3blUtS3JmU1I0NWJlYVlSdTlnUXdvSQ?oc=5"
+      },
+      {
+        "headline": "India\u2019s November retail inflation at 6.17% on-year",
+        "source": "Investing.com",
+        "section": "Macro & Economy",
+        "link": "https://www.investing.com/news/economy-news/indias-november-retail-inflation-at-617-onyear-5084784"
+      },
+      {
+        "headline": "OpenAI IPO: What the reported 2027 target means",
+        "source": "NeoTeo",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wbEM0aHZ4MFBuUGJSOFBvRWwzdUY5WHVXWm9jRnY2ZWZCb3lpdnU2Tk5oVUdfbnBoLVpnZVA3VTJwTEVBRXM0cjdFazF2b2llYVZVMmJKVVA4c2tlcERfWDBuZWRmQ2JINU1zSVBvQW5YOThVd0pxdGpMT3VQZw?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 21,
-      "Macro & Economy": 4,
-      "Investment Banking & Deals": 2,
-      "Real Estate & REITs": 2,
-      "Earnings & Results": 0,
-      "Tech & Fintech": 10
+      "Stock Market & Equities": 69,
+      "Macro & Economy": 51,
+      "Investment Banking & Deals": 42,
+      "Real Estate & REITs": 38,
+      "Earnings & Results": 13,
+      "Tech & Fintech": 55
     }
   },
   {
