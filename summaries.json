@@ -2,7 +2,7 @@
   {
     "week": "2026-W51",
     "label": "Week of December 14\u201318, 2026",
-    "generated": "2026-12-16T18:00:31.448423+00:00",
+    "generated": "2026-12-16T20:45:00.221154+00:00",
     "bullets": [
       {
         "headline": "Oracle pops 10% as analysts applaud earnings momentum",
@@ -11,16 +11,16 @@
         "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
       },
       {
-        "headline": "Nvidia Promotes Healthcare Executive After Huang Affair With VP",
-        "source": "Bloomberg",
-        "section": "Tech & Fintech",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp"
+        "headline": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
+        "source": "Reuters",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5"
       },
       {
-        "headline": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
-        "source": "Reuters",
+        "headline": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+        "source": "MarketWatch",
         "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5"
+        "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories"
       },
       {
         "headline": "Trump\u2019s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
@@ -29,37 +29,37 @@
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR3RsSFRSSUs2b0hydDZmLWVfQTM1SGVkU2lPaTFxNjcxXzVTNkdNYkVhdkdXbHNpanhWSU9GLVB0S0V3djJQY3Zsa0ktT3NDRFN3LXVGNjNhaW1qUzVtWmNRN1lVaC1FMjdaNkxWYnlXNjJoNTF5S2pDcC0tT0VVbTN0UVV5Uzlzb1c1cnJQUFNvdmlTMGNRcC1CYlR3Q1ZpWVdFckRUdw?oc=5"
       },
       {
-        "headline": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-        "source": "MarketWatch",
+        "headline": "Pfizer Projects Lower 2027 Revenue, Profit",
+        "source": "WSJ",
         "section": "Stock Market & Equities",
-        "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTldxMzdIaEJITXZyanJQdm1mTWFxdkVybGJ1VnZoTXl6aVdRT3VQWGtoQmgtNEY3SGxobDJaN1d2NTJVRDZlN3Z6c0YwUmVYTGRvWk9nWm5NQ1ZGTDhHMlJaV0Ztdk53eFNnbHpHdm5tanBTZ1drU1JyYVMwUWtMQkVURGF6UkF0SnRYd1cybGphQQ?oc=5"
+      },
+      {
+        "headline": "Nvidia reportedly pauses AI chip shipments to China",
+        "source": "TechCrunch",
+        "section": "Tech & Fintech",
+        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      },
+      {
+        "headline": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
+        "source": "Bloomberg",
+        "section": "Tech & Fintech",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
       },
       {
         "headline": "Goldman Sachs shifts Fed rate hike forecast to January after Williams\u2019 remarks",
         "source": "Investing.com",
         "section": "Macro & Economy",
         "link": "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892"
-      },
-      {
-        "headline": "Canada Inflation Cools to 2.4% in November",
-        "source": "WSJ",
-        "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXBkQ3QyR1lvLVZWdFBwVi11N3RRcEdJdndnRjhVNmVyblV0V1lGSDZfSV93dzRSbVBZMWxZSTJHYW9YNmlmVU1sZS13QWkyU2RvTkhzcnRacF9DLXo2NTNSRmdxVUFPd0xTUEt0cDJXV2lHNWxrZW8wQnhQcVE1cllTdkd4MjlYdThpcnV2YVpVeFBaVF9aSnd3?oc=5"
-      },
-      {
-        "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
-        "source": "TechCrunch",
-        "section": "Tech & Fintech",
-        "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 579,
-      "Macro & Economy": 377,
-      "Investment Banking & Deals": 475,
-      "Real Estate & REITs": 249,
-      "Earnings & Results": 218,
-      "Tech & Fintech": 443
+      "Stock Market & Equities": 611,
+      "Macro & Economy": 390,
+      "Investment Banking & Deals": 496,
+      "Real Estate & REITs": 275,
+      "Earnings & Results": 229,
+      "Tech & Fintech": 464
     }
   },
   {
