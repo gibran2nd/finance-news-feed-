@@ -2,13 +2,19 @@
   {
     "week": "2026-W51",
     "label": "Week of December 14\u201318, 2026",
-    "generated": "2026-12-16T20:45:00.221154+00:00",
+    "generated": "2026-12-16T22:00:25.729734+00:00",
     "bullets": [
       {
         "headline": "Oracle pops 10% as analysts applaud earnings momentum",
         "source": "CNBC",
         "section": "Earnings & Results",
         "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+      },
+      {
+        "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+        "source": "TechCrunch",
+        "section": "Tech & Fintech",
+        "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
       },
       {
         "headline": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
@@ -35,16 +41,10 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTldxMzdIaEJITXZyanJQdm1mTWFxdkVybGJ1VnZoTXl6aVdRT3VQWGtoQmgtNEY3SGxobDJaN1d2NTJVRDZlN3Z6c0YwUmVYTGRvWk9nWm5NQ1ZGTDhHMlJaV0Ztdk53eFNnbHpHdm5tanBTZ1drU1JyYVMwUWtMQkVURGF6UkF0SnRYd1cybGphQQ?oc=5"
       },
       {
-        "headline": "Nvidia reportedly pauses AI chip shipments to China",
-        "source": "TechCrunch",
-        "section": "Tech & Fintech",
-        "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-      },
-      {
-        "headline": "Google to Pay $1 Billion, Let Schools Limit AI in Searches",
+        "headline": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
         "source": "Bloomberg",
         "section": "Tech & Fintech",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/google-to-let-schools-opt-out-of-ai-in-search-under-ftc-deal"
+        "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says"
       },
       {
         "headline": "Goldman Sachs shifts Fed rate hike forecast to January after Williams\u2019 remarks",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 611,
-      "Macro & Economy": 390,
-      "Investment Banking & Deals": 496,
-      "Real Estate & REITs": 275,
-      "Earnings & Results": 229,
-      "Tech & Fintech": 464
+      "Stock Market & Equities": 626,
+      "Macro & Economy": 398,
+      "Investment Banking & Deals": 501,
+      "Real Estate & REITs": 284,
+      "Earnings & Results": 243,
+      "Tech & Fintech": 470
     }
   },
   {
