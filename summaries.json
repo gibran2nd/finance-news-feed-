@@ -2,19 +2,25 @@
   {
     "week": "2026-W51",
     "label": "Week of December 14\u201318, 2026",
-    "generated": "2026-12-17T01:00:23.829626+00:00",
+    "generated": "2026-12-17T12:00:28.072805+00:00",
     "bullets": [
       {
-        "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+        "headline": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
         "source": "CNBC",
-        "section": "Tech & Fintech",
-        "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+        "section": "Stock Market & Equities",
+        "link": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
       },
       {
         "headline": "Positive Oracle earnings result does little to ease AI jitters",
         "source": "Reuters",
         "section": "Earnings & Results",
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zOV9mX2ROU3E2WndIUUtWRWloX2FNZkpGTFBEMmxnRTYzb0tocV9oanJGT3V1alczZmJMTnZNVFdUUUp4THBFWDR6blptRmFuRGJNU0UtZUdNdFU2Z1kxdERPWjhFVDNqeXIzUVF2Z0VCOFZmVS1kLVV3?oc=5"
+      },
+      {
+        "headline": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+        "source": "MarketWatch",
+        "section": "Investment Banking & Deals",
+        "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories"
       },
       {
         "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
@@ -29,12 +35,6 @@
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeVFoZGlpcTJUTk03T3UyNWVDZVVlQ2ZTTG9UODVpdHowNGNyWGIwN25tNHhoT29WeFZSN2JxTG9NVnpqYXZyS0liSDgzVW9TbG9vOFFoTHhxZWF3M1JsWUJ4THlnTkE4QzduZThGTmM5SDNaSnJYclg2NGs2WW13WjlnR1V6WnlOQm1xRHlMN3F6Y1dQ?oc=5"
       },
       {
-        "headline": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-        "source": "MarketWatch",
-        "section": "Investment Banking & Deals",
-        "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories"
-      },
-      {
         "headline": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
         "source": "Bloomberg",
         "section": "Stock Market & Equities",
@@ -47,19 +47,19 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTldxMzdIaEJITXZyanJQdm1mTWFxdkVybGJ1VnZoTXl6aVdRT3VQWGtoQmgtNEY3SGxobDJaN1d2NTJVRDZlN3Z6c0YwUmVYTGRvWk9nWm5NQ1ZGTDhHMlJaV0Ztdk53eFNnbHpHdm5tanBTZ1drU1JyYVMwUWtMQkVURGF6UkF0SnRYd1cybGphQQ?oc=5"
       },
       {
-        "headline": "Goldman Sachs shifts Fed rate hike forecast to January after Williams\u2019 remarks",
-        "source": "Investing.com",
-        "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892"
+        "headline": "Ramp raises $3bn at $78bn valuation",
+        "source": "Finextra",
+        "section": "Tech & Fintech",
+        "link": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 650,
-      "Macro & Economy": 409,
-      "Investment Banking & Deals": 518,
-      "Real Estate & REITs": 291,
-      "Earnings & Results": 254,
-      "Tech & Fintech": 492
+      "Stock Market & Equities": 710,
+      "Macro & Economy": 470,
+      "Investment Banking & Deals": 568,
+      "Real Estate & REITs": 301,
+      "Earnings & Results": 291,
+      "Tech & Fintech": 534
     }
   },
   {
