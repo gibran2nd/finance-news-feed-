@@ -2,13 +2,19 @@
   {
     "week": "2026-W51",
     "label": "Week of December 14\u201318, 2026",
-    "generated": "2026-12-16T22:00:25.729734+00:00",
+    "generated": "2026-12-17T01:00:23.829626+00:00",
     "bullets": [
       {
-        "headline": "Oracle pops 10% as analysts applaud earnings momentum",
+        "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
         "source": "CNBC",
+        "section": "Tech & Fintech",
+        "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html"
+      },
+      {
+        "headline": "Positive Oracle earnings result does little to ease AI jitters",
+        "source": "Reuters",
         "section": "Earnings & Results",
-        "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zOV9mX2ROU3E2WndIUUtWRWloX2FNZkpGTFBEMmxnRTYzb0tocV9oanJGT3V1alczZmJMTnZNVFdUUUp4THBFWDR6blptRmFuRGJNU0UtZUdNdFU2Z1kxdERPWjhFVDNqeXIzUVF2Z0VCOFZmVS1kLVV3?oc=5"
       },
       {
         "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
@@ -17,10 +23,10 @@
         "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
       },
       {
-        "headline": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
-        "source": "Reuters",
+        "headline": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
+        "source": "AP",
         "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeVFoZGlpcTJUTk03T3UyNWVDZVVlQ2ZTTG9UODVpdHowNGNyWGIwN25tNHhoT29WeFZSN2JxTG9NVnpqYXZyS0liSDgzVW9TbG9vOFFoTHhxZWF3M1JsWUJ4THlnTkE4QzduZThGTmM5SDNaSnJYclg2NGs2WW13WjlnR1V6WnlOQm1xRHlMN3F6Y1dQ?oc=5"
       },
       {
         "headline": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
@@ -29,22 +35,16 @@
         "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories"
       },
       {
-        "headline": "Trump\u2019s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
-        "source": "AP",
+        "headline": "Trump Media Shareholders Approve Merger with Nuclear Fusion Firm",
+        "source": "Bloomberg",
         "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR3RsSFRSSUs2b0hydDZmLWVfQTM1SGVkU2lPaTFxNjcxXzVTNkdNYkVhdkdXbHNpanhWSU9GLVB0S0V3djJQY3Zsa0ktT3NDRFN3LXVGNjNhaW1qUzVtWmNRN1lVaC1FMjdaNkxWYnlXNjJoNTF5S2pDcC0tT0VVbTN0UVV5Uzlzb1c1cnJQUFNvdmlTMGNRcC1CYlR3Q1ZpWVdFckRUdw?oc=5"
+        "link": "https://www.bloomberg.com/news/articles/2026-12-14/trump-media-shareholders-approve-merger-with-nuclear-fusion-firm"
       },
       {
         "headline": "Pfizer Projects Lower 2027 Revenue, Profit",
         "source": "WSJ",
         "section": "Stock Market & Equities",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTldxMzdIaEJITXZyanJQdm1mTWFxdkVybGJ1VnZoTXl6aVdRT3VQWGtoQmgtNEY3SGxobDJaN1d2NTJVRDZlN3Z6c0YwUmVYTGRvWk9nWm5NQ1ZGTDhHMlJaV0Ztdk53eFNnbHpHdm5tanBTZ1drU1JyYVMwUWtMQkVURGF6UkF0SnRYd1cybGphQQ?oc=5"
-      },
-      {
-        "headline": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
-        "source": "Bloomberg",
-        "section": "Tech & Fintech",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says"
       },
       {
         "headline": "Goldman Sachs shifts Fed rate hike forecast to January after Williams\u2019 remarks",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 626,
-      "Macro & Economy": 398,
-      "Investment Banking & Deals": 501,
-      "Real Estate & REITs": 284,
-      "Earnings & Results": 243,
-      "Tech & Fintech": 470
+      "Stock Market & Equities": 650,
+      "Macro & Economy": 409,
+      "Investment Banking & Deals": 518,
+      "Real Estate & REITs": 291,
+      "Earnings & Results": 254,
+      "Tech & Fintech": 492
     }
   },
   {
