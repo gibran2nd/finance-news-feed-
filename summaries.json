@@ -2,7 +2,7 @@
   {
     "week": "2026-W51",
     "label": "Week of December 14\u201318, 2026",
-    "generated": "2026-12-17T22:00:33.944096+00:00",
+    "generated": "2026-12-18T01:00:34.919398+00:00",
     "bullets": [
       {
         "headline": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
@@ -11,16 +11,22 @@
         "link": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
       },
       {
-        "headline": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+        "headline": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
         "source": "Reuters",
         "section": "Earnings & Results",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5"
       },
       {
-        "headline": "ECB raises rates for third time this year",
+        "headline": "Micron earnings beat by $1.49, revenue topped estimates",
         "source": "Investing.com",
+        "section": "Earnings & Results",
+        "link": "https://www.investing.com/news/earnings/micron-earnings-beat-by-149-revenue-topped-estimates-5093501"
+      },
+      {
+        "headline": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
+        "source": "AP",
         "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/instant-view-ecb-raises-rates-for-third-time-this-year-5092678"
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5"
       },
       {
         "headline": "US Stocks Rise as Investors Await Oracle Earnings, Economic Data",
@@ -29,37 +35,31 @@
         "link": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings"
       },
       {
-        "headline": "Retail sales flatten in November from October but lower gas prices masked strong spending elsewhere",
-        "source": "AP",
+        "headline": "Ramp raises $3bn at $78bn valuation",
+        "source": "Finextra",
+        "section": "Tech & Fintech",
+        "link": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "headline": "U.S. Retail Sales Remained Stable in November",
+        "source": "WSJ",
         "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeVFoZGlpcTJUTk03T3UyNWVDZVVlQ2ZTTG9UODVpdHowNGNyWGIwN25tNHhoT29WeFZSN2JxTG9NVnpqYXZyS0liSDgzVW9TbG9vOFFoTHhxZWF3M1JsWUJ4THlnTkE4QzduZThGTmM5SDNaSnJYclg2NGs2WW13WjlnR1V6WnlOQm1xRHlMN3F6Y1dQ?oc=5"
+        "link": "https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8?mod=rss_socialeconomyfeed"
       },
       {
         "headline": "FTSE 100 Rises as Bank of England Unexpectedly Holds Interest Rates at 4%",
         "source": "Share Talk",
         "section": "Macro & Economy",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEd2Qy1sbkZ3dzdJVXQycVd3NGR5MzNlZ0kwMWN4NWZiSkxSR3dWUlhFeGltNG1XQV9DVXNzdkdSTlpibWJMek1GNUhUclF3Q3J3enhlNXYwSk9EYjFERUZTR3NqNk9YMjBNb28xakU0MnhpcnNaWG05SlJ5WnF6UkZnVE1VNE01TnZWQ1FuTkFsOXpySjZwblZzUFI1SDhXQ3c?oc=5"
-      },
-      {
-        "headline": "InCred Holdings makes flat market debut, lists at INR 129 against IPO price of INR 130, valued at INR 9,518 crore",
-        "source": "PropNewsTime",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb2tGZHNaa2hFY2VucDFPczlBV0lXVF9FY0pzVU54Yk5HeXotb2JmZXFmVFJFVm1EQ0pSN2JyU3RRRnU5Zk5jandKamR6WDV2T2FvN2xYZG5zYkdLWjJhQWdZVF8zbzJGTzVZSWNfdW4temQ2bV96ZXFSenpEZy03all5dThMTjU3U0VwVzVVckQ5c2xYS1JRVURYdnM5d2pqSml5Rk1FczkzNGw5OTRmSzZWREhkb1BUSHNzTWpQaVlRNFNpb2l1V2xpaUNLRXh1cE9BVVhEQzVQU3dxd285eEFjSFR2MGZ0Z1NHXzIyNlJZQVZrZHc?oc=5"
-      },
-      {
-        "headline": "Trump talks up nuclear fusion\u2019s \u2018tremendous potential\u2019 a day after Trump Media shareholders OK fusion-company merger",
-        "source": "MarketWatch",
-        "section": "Stock Market & Equities",
-        "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 803,
-      "Macro & Economy": 546,
-      "Investment Banking & Deals": 724,
-      "Real Estate & REITs": 363,
-      "Earnings & Results": 382,
-      "Tech & Fintech": 623
+      "Stock Market & Equities": 843,
+      "Macro & Economy": 556,
+      "Investment Banking & Deals": 768,
+      "Real Estate & REITs": 372,
+      "Earnings & Results": 403,
+      "Tech & Fintech": 639
     }
   },
   {
