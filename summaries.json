@@ -2,31 +2,25 @@
   {
     "week": "2026-W51",
     "label": "Week of December 14\u201318, 2026",
-    "generated": "2026-12-18T01:00:34.919398+00:00",
+    "generated": "2026-12-18T12:00:40.061489+00:00",
     "bullets": [
       {
-        "headline": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-        "source": "CNBC",
-        "section": "Stock Market & Equities",
-        "link": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
-      },
-      {
-        "headline": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
+        "headline": "California police nab more than $200 million in stolen Nvidia chips",
         "source": "Reuters",
-        "section": "Earnings & Results",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5"
+        "section": "Tech & Fintech",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5"
       },
       {
-        "headline": "Micron earnings beat by $1.49, revenue topped estimates",
+        "headline": "Micron earnings test tech-fueled stock market rally",
+        "source": "CNBC",
+        "section": "Earnings & Results",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5"
+      },
+      {
+        "headline": "ECB raises rates for third time this year",
         "source": "Investing.com",
-        "section": "Earnings & Results",
-        "link": "https://www.investing.com/news/earnings/micron-earnings-beat-by-149-revenue-topped-estimates-5093501"
-      },
-      {
-        "headline": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
-        "source": "AP",
         "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5"
+        "link": "https://www.investing.com/news/economy-news/instant-view-ecb-raises-rates-for-third-time-this-year-5092678"
       },
       {
         "headline": "US Stocks Rise as Investors Await Oracle Earnings, Economic Data",
@@ -35,31 +29,37 @@
         "link": "https://www.bloomberg.com/news/articles/2026-12-14/us-stocks-set-to-rebound-as-investors-brace-for-oracle-earnings"
       },
       {
+        "headline": "OpenAI IPO Eyed for Early 2027 After Anthropic's Debut",
+        "source": "Gotrade",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VZHFBWE11c19YR1liY0Q3OTE1Rk94Y2R2YURUWUxiV0VsRGl1TnZOU1hBa3ZWVHFCcHJ2S2NlNkNaeTBjRkVzdWFoajE5dWk5ak5hWFUwSGRwTDd2Y2Y5QmxFUV95Q0NQcHdDOXBYLURtbGxzX2U3MmZrYVBRdw?oc=5"
+      },
+      {
+        "headline": "Moderna\u2019s stock soars as cancer vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+        "source": "MarketWatch",
+        "section": "Stock Market & Equities",
+        "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories"
+      },
+      {
         "headline": "Ramp raises $3bn at $78bn valuation",
         "source": "Finextra",
         "section": "Tech & Fintech",
         "link": "https://www.finextra.com/newsarticle/48908/ramp-raises-3bn-at-78bn-valuation?utm_medium=rssfinextra&utm_source=finextrafeed"
       },
       {
-        "headline": "U.S. Retail Sales Remained Stable in November",
-        "source": "WSJ",
-        "section": "Macro & Economy",
-        "link": "https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8?mod=rss_socialeconomyfeed"
-      },
-      {
-        "headline": "FTSE 100 Rises as Bank of England Unexpectedly Holds Interest Rates at 4%",
-        "source": "Share Talk",
-        "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEd2Qy1sbkZ3dzdJVXQycVd3NGR5MzNlZ0kwMWN4NWZiSkxSR3dWUlhFeGltNG1XQV9DVXNzdkdSTlpibWJMek1GNUhUclF3Q3J3enhlNXYwSk9EYjFERUZTR3NqNk9YMjBNb28xakU0MnhpcnNaWG05SlJ5WnF6UkZnVE1VNE01TnZWQ1FuTkFsOXpySjZwblZzUFI1SDhXQ3c?oc=5"
+        "headline": "Trump\u2019s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock",
+        "source": "AP",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR3RsSFRSSUs2b0hydDZmLWVfQTM1SGVkU2lPaTFxNjcxXzVTNkdNYkVhdkdXbHNpanhWSU9GLVB0S0V3djJQY3Zsa0ktT3NDRFN3LXVGNjNhaW1qUzVtWmNRN1lVaC1FMjdaNkxWYnlXNjJoNTF5S2pDcC0tT0VVbTN0UVV5Uzlzb1c1cnJQUFNvdmlTMGNRcC1CYlR3Q1ZpWVdFckRUdw?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 843,
-      "Macro & Economy": 556,
-      "Investment Banking & Deals": 768,
-      "Real Estate & REITs": 372,
-      "Earnings & Results": 403,
-      "Tech & Fintech": 639
+      "Stock Market & Equities": 909,
+      "Macro & Economy": 605,
+      "Investment Banking & Deals": 846,
+      "Real Estate & REITs": 384,
+      "Earnings & Results": 428,
+      "Tech & Fintech": 675
     }
   },
   {
