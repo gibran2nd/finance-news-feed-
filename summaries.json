@@ -2,14 +2,8 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-21T15:00:35.036686+00:00",
+    "generated": "2026-12-21T18:00:32.416767+00:00",
     "bullets": [
-      {
-        "headline": "DuPont to buy Nelipak for $1.63 billion",
-        "source": "Reuters",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1ZoMG1uOHVGWDBwNkJaMldhWVVGRnphZXhyNWNSU0M1MkNEYTIxaWdXMWdVeG1kRl83Q1N6WVROZ2NlTjVwQ3FMbkM3MFVhbThoMGxteDdaeWdRZjdoRWY2Rm5hUjdTZGkyZGNQeVQzekI4YVg4Z2xZeDlzbWNSb0pHSnNzM0JrQ2F5OFdvOA?oc=5"
-      },
       {
         "headline": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
         "source": "CNBC",
@@ -17,10 +11,22 @@
         "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
       },
       {
-        "headline": "Amazon Teams Up With AI Personal Assistant Startup Instinct",
+        "headline": "DuPont to buy Nelipak for $1.63 billion",
+        "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1ZoMG1uOHVGWDBwNkJaMldhWVVGRnphZXhyNWNSU0M1MkNEYTIxaWdXMWdVeG1kRl83Q1N6WVROZ2NlTjVwQ3FMbkM3MFVhbThoMGxteDdaeWdRZjdoRWY2Rm5hUjdTZGkyZGNQeVQzekI4YVg4Z2xZeDlzbWNSb0pHSnNzM0JrQ2F5OFdvOA?oc=5"
+      },
+      {
+        "headline": "Citi Targets S&P 500 at 8,300",
         "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/videos/2026-12-21/citi-targets-s-p-500-at-8-300-video"
+      },
+      {
+        "headline": "Amazon Throws X-Energy, Oklo, and Other Beaten-Down Nuclear Stocks a Lifeline",
+        "source": "Barron's",
         "section": "Tech & Fintech",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct"
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOek9NWnhNT291THlKNnkxNGt6M0htejZzeGo3TkxpcmpQRUJva2xaMWY4ek9oMlRlYk95dmR4NXlITHNLYU00dHdEeXRaaDJlNnJONlZJSDdWSm90ZDZSYnpwTlI1Nk9lY0R4Q3NFR1NEb2IzcjdtSTV6Um5FaHdVOU9wOTk?oc=5"
       },
       {
         "headline": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
@@ -29,10 +35,10 @@
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5"
       },
       {
-        "headline": "Why Nvidia Stock Is Rising After Senate Passes Chip Export Curbs",
-        "source": "Barron's",
+        "headline": "US Senate passes export-control legislation amid Nvidia concerns",
+        "source": "Reuters",
         "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
       },
       {
         "headline": "Gold Falls Ahead of U.S. Inflation Data",
@@ -45,21 +51,15 @@
         "source": "Reuters",
         "section": "Tech & Fintech",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzE0RE80eFJZa08wN2ZGdl9UZmhrSlRGbTUwUTdnVXF0dFNNcFdsalQtZkFKSWN2V01QaUJfeWF0TXRJbW5qVWVSbzZjWkllVlVjU2M5MDRzSlJmUnNaampkdDh1OWMxM0FDWGttZlRwMUFaZUVOdTVjemMwTkpnUEpaSkdYY0pURU43cmxNXzdGYnVKTDlyNmZTVEhmOVQ0eXZpa1JrVXRSd1E1alMxQUJ0Ny1MTWljWmpuRHJn?oc=5"
-      },
-      {
-        "headline": "CaixaBank buys BNP Paribas' Portuguese finance arm for \u20ac620m",
-        "source": "FinTech Futures",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVBudF9aNl9uT3h1ZWx4Yk1NQkVoOTlrRElHMzhWalFnUjRjTUFTZTVwOFhlZWlObmZOY3BGU2lFVnREX2FhaTRHTXpHSklPYWUzTTJEbUNjS2ZBUnRITGZ0U0I2WWsxUzBhMm1DYU1MRnlqZk5TQXJCOGVXMTYxcjJad3h4aUp3VDNyWklhV3lTVEJNUmZfMw?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 108,
-      "Macro & Economy": 57,
-      "Investment Banking & Deals": 101,
-      "Real Estate & REITs": 29,
-      "Earnings & Results": 29,
-      "Tech & Fintech": 80
+      "Stock Market & Equities": 129,
+      "Macro & Economy": 68,
+      "Investment Banking & Deals": 118,
+      "Real Estate & REITs": 55,
+      "Earnings & Results": 33,
+      "Tech & Fintech": 105
     }
   },
   {
