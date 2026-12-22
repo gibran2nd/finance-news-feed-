@@ -2,13 +2,19 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-22T12:00:33.512435+00:00",
+    "generated": "2026-12-22T15:00:33.020011+00:00",
     "bullets": [
       {
-        "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+        "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
         "source": "CNBC",
+        "section": "Tech & Fintech",
+        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+      },
+      {
+        "headline": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+        "source": "AP",
         "section": "Stock Market & Equities",
-        "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4?oc=5"
       },
       {
         "headline": "Anthropic Shares Fall 11% on Nasdaq 100 Debut as Investors Cash In After 87% Post-IPO Rally",
@@ -23,10 +29,10 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1ZoMG1uOHVGWDBwNkJaMldhWVVGRnphZXhyNWNSU0M1MkNEYTIxaWdXMWdVeG1kRl83Q1N6WVROZ2NlTjVwQ3FMbkM3MFVhbThoMGxteDdaeWdRZjdoRWY2Rm5hUjdTZGkyZGNQeVQzekI4YVg4Z2xZeDlzbWNSb0pHSnNzM0JrQ2F5OFdvOA?oc=5"
       },
       {
-        "headline": "Why Nvidia Stock Is Rising After Senate Passes Chip Export Curbs",
-        "source": "Barron's",
-        "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5"
+        "headline": "Acko files DRHP for IPO, seeks \u20b91,250 crore fresh capital; Amazon, Lightspeed among sellers",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdUVDQWk4VUgyTW1YMmo2Q1gzYWM2WFJTNHdlMEtVeGpyck94WEVEQUdEQlNsLXBSRzd0UW5RTU9WNW40SmdYUzFKVHZwaVJiOGpHMS1XZFNnX3c0c2llU0k2T0xxQkY3Wk5ETWZBSmtzVjJqUmQ3U1N4MERlcl9YQVRNMjhZWm5ublFHdm1nNTlFaHF0OVBQWnFVankxYWhORG5pWnYyU3BjWlNDamJacmpJMlp2dnBEaVBTdGxlNUlKTGVuWE95dXFtNVNJeHdyYUk4ZGJvQnJPbEJlYzc0NtIB5gFBVV95cUxQMjFCbnpSMC1aYzI3OWtzUjliQV93M1Q0V0VBdlVQeEtfVGZoX3FraG5CcDNUdVN3bHdsWEEtRGZZelVXOU9jWC1YV0IyT1RrQk9ub1NYdmhPWG9sb05TSXZkZFdRc19IYjRPUGpuelpvYzZ1RHR3dm55eW9GSnVvdXdKSlJKNWZhS1R1UlVpcnZqSzdJeG9hWlRyVE1RZC1xWFp6Tk1aY3RTaFg1WlhKM2JRUTdSODdIVkZfVW5sUFV2VzJ5U2gtbV90aXoxOWRSaFBJa1hVQlNFTWdVTmpDSG53a1ZqZw?oc=5"
       },
       {
         "headline": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
@@ -41,25 +47,19 @@
         "link": "https://www.investing.com/news/earnings/reckitt-cuts-2026-sales-growth-outlook-as-china-trading-weakens-in-q4-5099616"
       },
       {
-        "headline": "Citi Targets S&P 500 at 8,300",
-        "source": "Bloomberg",
-        "section": "Stock Market & Equities",
-        "link": "https://www.bloomberg.com/news/videos/2026-12-21/citi-targets-s-p-500-at-8-300-video"
-      },
-      {
-        "headline": "Gold Falls Ahead of U.S. Inflation Data",
-        "source": "WSJ",
-        "section": "Macro & Economy",
-        "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main"
+        "headline": "Israeli PM Eisenkot prepares to meet with US President Trump",
+        "source": "FT",
+        "section": "Tech & Fintech",
+        "link": "https://www.ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b?syn-25a6b1a6=1"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 238,
-      "Macro & Economy": 140,
-      "Investment Banking & Deals": 258,
-      "Real Estate & REITs": 116,
-      "Earnings & Results": 76,
-      "Tech & Fintech": 168
+      "Stock Market & Equities": 270,
+      "Macro & Economy": 161,
+      "Investment Banking & Deals": 284,
+      "Real Estate & REITs": 130,
+      "Earnings & Results": 83,
+      "Tech & Fintech": 181
     }
   },
   {
