@@ -2,7 +2,7 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-22T18:00:34.414291+00:00",
+    "generated": "2026-12-22T18:43:09.055038+00:00",
     "bullets": [
       {
         "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
@@ -11,16 +11,16 @@
         "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
       },
       {
-        "headline": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-        "source": "AP",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4?oc=5"
-      },
-      {
         "headline": "Anthropic Shares Fall 11% on Nasdaq 100 Debut as Investors Cash In After 87% Post-IPO Rally",
         "source": "Tekedia",
         "section": "Stock Market & Equities",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWUUtMk9sU0ExcWpUdGg5RkV1S3R2UDZMS1hYbFdTdHZkdTN3dVNlMjNIV3dFQmpBUU95MktiVDVUV0pSZHQ3ZW5EOUFwemNoVnNFTDA4ZEpKNzFZTzFEdVBmR1J2ZzlGaERCYkoxQVpnUjFqVmIwa1lYajZfM0tkMGJQVlZqTUt3Mzc3R0tlUmxmQURUQ1NSSlpKLVVFdzV2VXFkQmg3eUVVUHJpcDhQMF93TXM?oc=5"
+      },
+      {
+        "headline": "SpaceX Lands Starship Booster, Aims for First Double Catch",
+        "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch"
       },
       {
         "headline": "DuPont to buy Nelipak for $1.63 billion",
@@ -29,10 +29,10 @@
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1ZoMG1uOHVGWDBwNkJaMldhWVVGRnphZXhyNWNSU0M1MkNEYTIxaWdXMWdVeG1kRl83Q1N6WVROZ2NlTjVwQ3FMbkM3MFVhbThoMGxteDdaeWdRZjdoRWY2Rm5hUjdTZGkyZGNQeVQzekI4YVg4Z2xZeDlzbWNSb0pHSnNzM0JrQ2F5OFdvOA?oc=5"
       },
       {
-        "headline": "Market Volatility Crashes U.S. Consumer Confidence Recovery",
-        "source": "WSJ",
+        "headline": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
+        "source": "AP",
         "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNmFYdVpSenJfZ2d0Y0wzemVrSWhPYXAxN1gzeGI0WS1fcmdrMjFobUp0Q3N1bS1GMkJaVEd0TTFFc3JmeEJpb2dvZ2pKbFRkQTNtTlByYm9XbU1vTkdwZjY0X0h1cXhiSXVUcXJ3cVZfLTc4bHhGZDlmVjd6NlpTMGNaOFdBY2htcG5XNVhKZnJPYXZwMkRFeXF4WF9acTgwRVNkSjlIdkJxUUpf?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5"
       },
       {
         "headline": "Acko files DRHP for IPO, seeks \u20b91,250 crore fresh capital; Amazon, Lightspeed among sellers",
@@ -47,19 +47,19 @@
         "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories"
       },
       {
-        "headline": "Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4; shares fall",
-        "source": "Investing.com",
-        "section": "Stock Market & Equities",
-        "link": "https://www.investing.com/news/earnings/reckitt-cuts-2026-sales-growth-outlook-as-china-trading-weakens-in-q4-5099616"
+        "headline": "ANT Stock On Track For Worst Day Since IPO, Sheds Over $200B On Nasdaq-100 Debut",
+        "source": "TradingView",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3dCc2Q3dUZ3OG1HV3RkLWViTlFDR2NnaHJkTHRfQjIzZHQ5SDFwbXpWYzdoc3hDZVA5TUNpaUhkNmlHcjJVaWVWVW01RnlGTVVuX202QVpwRGZMa09jbTN6SEZiaXFMekptdkI1a01Hd1ZJRWFHRldmUVdIRy1NaFhGY2RPUlJnMWszcExiSmdaMU1uVUxyMm1QbkJtdm1pb2prRkxYdEZuSlhqTkNkQ2FWekVZNEtSazhXX2ZfU0tMU0owRkpqa1BvSDJYTTMxMUdoNHJn?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 289,
-      "Macro & Economy": 179,
-      "Investment Banking & Deals": 303,
-      "Real Estate & REITs": 151,
-      "Earnings & Results": 94,
-      "Tech & Fintech": 199
+      "Stock Market & Equities": 293,
+      "Macro & Economy": 183,
+      "Investment Banking & Deals": 305,
+      "Real Estate & REITs": 159,
+      "Earnings & Results": 95,
+      "Tech & Fintech": 205
     }
   },
   {
