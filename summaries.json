@@ -2,14 +2,8 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-24T12:00:31.436426+00:00",
+    "generated": "2026-12-24T15:00:36.386875+00:00",
     "bullets": [
-      {
-        "headline": "US-China trade truce gives stocks Christmas lift",
-        "source": "Reuters",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5"
-      },
       {
         "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
         "source": "CNBC",
@@ -17,10 +11,10 @@
         "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
       },
       {
-        "headline": "Anthropic Shares Fall 11% on Nasdaq 100 Debut as Investors Cash In After 87% Post-IPO Rally",
-        "source": "Tekedia",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWUUtMk9sU0ExcWpUdGg5RkV1S3R2UDZMS1hYbFdTdHZkdTN3dVNlMjNIV3dFQmpBUU95MktiVDVUV0pSZHQ3ZW5EOUFwemNoVnNFTDA4ZEpKNzFZTzFEdVBmR1J2ZzlGaERCYkoxQVpnUjFqVmIwa1lYajZfM0tkMGJQVlZqTUt3Mzc3R0tlUmxmQURUQ1NSSlpKLVVFdzV2VXFkQmg3eUVVUHJpcDhQMF93TXM?oc=5"
+        "headline": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+        "source": "Bloomberg",
+        "section": "Tech & Fintech",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
       },
       {
         "headline": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
@@ -29,22 +23,28 @@
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5"
       },
       {
-        "headline": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
-        "source": "Bloomberg",
+        "headline": "Anthropic Shares Fall 11% on Nasdaq 100 Debut as Investors Cash In After 87% Post-IPO Rally",
+        "source": "Tekedia",
         "section": "Stock Market & Equities",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWUUtMk9sU0ExcWpUdGg5RkV1S3R2UDZMS1hYbFdTdHZkdTN3dVNlMjNIV3dFQmpBUU95MktiVDVUV0pSZHQ3ZW5EOUFwemNoVnNFTDA4ZEpKNzFZTzFEdVBmR1J2ZzlGaERCYkoxQVpnUjFqVmIwa1lYajZfM0tkMGJQVlZqTUt3Mzc3R0tlUmxmQURUQ1NSSlpKLVVFdzV2VXFkQmg3eUVVUHJpcDhQMF93TXM?oc=5"
       },
       {
-        "headline": "Pernod Ricard\u2019s Indian Subsidiary Files For IPO \u2013 Reports",
-        "source": "Checkout",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWFgwcUNCWTVJUnR0bnR5RUVYRkVzcnN5UHdQa3VMS2NiNjdiQWFfeXo1d3NQUnExT2FVenhseUxkTE1FRjBaM3ZjYmh6V01zcVE3ajc0V1N2M3ZoNGY5blZBUHZRZDczc201RzM1Z0IzQ2VyV1lIdldRS0ZPd1hrcXRZYnNaTHRad2x2a0pmQURTT3dhM2pv?oc=5"
+        "headline": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
+        "source": "WSJ",
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=rss_Technology"
       },
       {
-        "headline": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
+        "headline": "Entity backed by UAE\u2019s Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports",
         "source": "Investing.com",
-        "section": "Stock Market & Equities",
-        "link": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
+        "section": "Tech & Fintech",
+        "link": "https://www.investing.com/news/economy-news/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-in-trumpbacked-crypto-venture-wsj-reports-5102063"
+      },
+      {
+        "headline": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say",
+        "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPangybVRjM2FxcnZHazVxT2VMN3M5ZlZma2hEY0lqZzBSTW15TFV4bWlnYmtvQUZjaTJXdEZRN0FrcE5tZFF0bXd3eUo5RFQ1eF9UTVMxOWV6cTQ1empsdWhTeUI4QTZsMXNQaXd4TmtJYm54amtYWlhNOXFESmoweFJiYWdtbGNCWE9qQzR1UmR1Q2JlTlNSUw?oc=5"
       },
       {
         "headline": "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 568,
-      "Macro & Economy": 366,
-      "Investment Banking & Deals": 453,
-      "Real Estate & REITs": 286,
-      "Earnings & Results": 168,
-      "Tech & Fintech": 313
+      "Stock Market & Equities": 589,
+      "Macro & Economy": 386,
+      "Investment Banking & Deals": 535,
+      "Real Estate & REITs": 293,
+      "Earnings & Results": 171,
+      "Tech & Fintech": 319
     }
   },
   {
