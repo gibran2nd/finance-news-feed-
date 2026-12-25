@@ -2,13 +2,19 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-25T15:00:47.741554+00:00",
+    "generated": "2026-12-25T18:00:33.029758+00:00",
     "bullets": [
       {
         "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
         "source": "CNBC",
         "section": "Tech & Fintech",
         "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+      },
+      {
+        "headline": "Straive, backed by EQT, files \u20b93,000 crore OFS-only IPO draft papers",
+        "source": "FlipItMoney",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1VpaGg3VERRaThNOGxsamNZV2RINFRLWXRMNDh5T0hpUWRxVmZhQjlRUW85OV9Nd25EQnVCd3dmWXh4MVItZVhsM1hESUJEYXJhMWFXRDRrRTR0UkNfdzVWV2pCVXo0bnh3TUdnMVY5WVpPVFJoWkJkSXhmWkI4bjEtRFZJZXB6TWZBSGNtMWx2TkJONHpFSA?oc=5"
       },
       {
         "headline": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
@@ -35,12 +41,6 @@
         "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_socialeconomyfeed"
       },
       {
-        "headline": "Straive, backed by EQT, files \u20b93,000 crore OFS-only IPO draft papers",
-        "source": "FlipItMoney",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1VpaGg3VERRaThNOGxsamNZV2RINFRLWXRMNDh5T0hpUWRxVmZhQjlRUW85OV9Nd25EQnVCd3dmWXh4MVItZVhsM1hESUJEYXJhMWFXRDRrRTR0UkNfdzVWV2pCVXo0bnh3TUdnMVY5WVpPVFJoWkJkSXhmWkI4bjEtRFZJZXB6TWZBSGNtMWx2TkJONHpFSA?oc=5"
-      },
-      {
         "headline": "Blackstone Acquires Majority Stake In Greek Online Marketplace Skroutz",
         "source": "ESM Magazine",
         "section": "Investment Banking & Deals",
@@ -54,12 +54,12 @@
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 668,
+      "Stock Market & Equities": 676,
       "Macro & Economy": 417,
-      "Investment Banking & Deals": 664,
-      "Real Estate & REITs": 340,
-      "Earnings & Results": 212,
-      "Tech & Fintech": 357
+      "Investment Banking & Deals": 673,
+      "Real Estate & REITs": 341,
+      "Earnings & Results": 213,
+      "Tech & Fintech": 361
     }
   },
   {
