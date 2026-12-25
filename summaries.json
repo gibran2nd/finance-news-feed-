@@ -2,8 +2,14 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-25T18:17:12.605021+00:00",
+    "generated": "2026-12-25T22:00:32.608381+00:00",
     "bullets": [
+      {
+        "headline": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows",
+        "source": "Reuters",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5"
+      },
       {
         "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
         "source": "CNBC",
@@ -17,10 +23,10 @@
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1VpaGg3VERRaThNOGxsamNZV2RINFRLWXRMNDh5T0hpUWRxVmZhQjlRUW85OV9Nd25EQnVCd3dmWXh4MVItZVhsM1hESUJEYXJhMWFXRDRrRTR0UkNfdzVWV2pCVXo0bnh3TUdnMVY5WVpPVFJoWkJkSXhmWkI4bjEtRFZJZXB6TWZBSGNtMWx2TkJONHpFSA?oc=5"
       },
       {
-        "headline": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-        "source": "Reuters",
+        "headline": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
+        "source": "Investing.com",
         "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
+        "link": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
       },
       {
         "headline": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
@@ -45,21 +51,15 @@
         "source": "ESM Magazine",
         "section": "Investment Banking & Deals",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0Tk0zTWxldW8zN2hacE41bURGUlRId2lIdkRKMlJGMUR4ejY3dG82cnQ1U19BNS1heUFlZ0VJdm4yRmt2b0JDd205bW9IWU15T18ycFRXajZNeUhWenZWZjYyMUZiMkpwdEI5R0JFaURqMl9JTjkwUE9MSnlIQkx2eXVqcUNiajJzNjVEMjdCRWxDUlhBR08ybUZuWFF4a1AtaXVReEZ5ME5tcmFSNThQeExKUFk?oc=5"
-      },
-      {
-        "headline": "Anthropic Shares Fall 11% on Nasdaq 100 Debut as Investors Cash In After 87% Post-IPO Rally",
-        "source": "Tekedia",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWUUtMk9sU0ExcWpUdGg5RkV1S3R2UDZMS1hYbFdTdHZkdTN3dVNlMjNIV3dFQmpBUU95MktiVDVUV0pSZHQ3ZW5EOUFwemNoVnNFTDA4ZEpKNzFZTzFEdVBmR1J2ZzlGaERCYkoxQVpnUjFqVmIwa1lYajZfM0tkMGJQVlZqTUt3Mzc3R0tlUmxmQURUQ1NSSlpKLVVFdzV2VXFkQmg3eUVVUHJpcDhQMF93TXM?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 679,
-      "Macro & Economy": 417,
-      "Investment Banking & Deals": 675,
-      "Real Estate & REITs": 341,
+      "Stock Market & Equities": 702,
+      "Macro & Economy": 419,
+      "Investment Banking & Deals": 688,
+      "Real Estate & REITs": 346,
       "Earnings & Results": 213,
-      "Tech & Fintech": 362
+      "Tech & Fintech": 366
     }
   },
   {
