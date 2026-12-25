@@ -2,25 +2,19 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-24T22:00:43.995643+00:00",
+    "generated": "2026-12-25T01:00:33.018458+00:00",
     "bullets": [
       {
-        "headline": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows",
-        "source": "Reuters",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5"
-      },
-      {
-        "headline": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
         "source": "CNBC",
         "section": "Tech & Fintech",
-        "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
       },
       {
-        "headline": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-        "source": "AP",
+        "headline": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+        "source": "Reuters",
         "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVlwR1ZuR1RHbFhST0d5N2RSRHpIc0NLWHM1S1hscVZfbFllczlhU1otMWo3UmVSN0JRQ1BaX2hIZkZ3Q1c0MUxFUWxUNzUxbHlobjdjWjY1ekR1U0d2Wm5objVNMDV6VEphUVc1NU5JbmlhMlJYZk1oWDc0NFplSE81M1AxakZNRGFwQW9RRHJ5ZjhRWkl5N3ZpTGEtb0gxYVctbA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5"
       },
       {
         "headline": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
@@ -29,37 +23,43 @@
         "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo"
       },
       {
+        "headline": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+        "source": "AP",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
+      },
+      {
+        "headline": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+        "source": "WSJ",
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
+      },
+      {
+        "headline": "U.S. and China Extend Trade Truce to July",
+        "source": "NYT",
+        "section": "Tech & Fintech",
+        "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+      },
+      {
+        "headline": "Pernod Ricard\u2019s Indian unit confidentially files for IPO, Reuters reports",
+        "source": "Digg",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oWlpZZzYxN2cySWVyRXd1NXV0TVR6TDNyODZleWVGNnEwQVIwTFA1dTJ6S3pDV2plem9zcTh1TzNnNHVHcDVUWkZldUZCYVpoaXc?oc=5"
+      },
+      {
         "headline": "Nasdaq futures dip; Congress passes new chip export curbs - what\u2019s moving markets",
         "source": "Investing.com",
         "section": "Stock Market & Equities",
         "link": "https://www.investing.com/news/economy-news/nasdaq-futures-dip-congress-passes-new-chip-export-curbs--whats-moving-markets-5099735"
-      },
-      {
-        "headline": "GTCR buys majority stake in insurance software leader Applied Systems",
-        "source": "Dealroom",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnRieUcxMllPdkFoTTdaTDd5YzRQdi1uamlJVzBwYnJYMll0Nl9XX25rbC1hVmtIQTRuTWhMWndlYlJDSjRTOVYwM2JQMTNYWEVJQlR3U3U3akRCT3kxdXNISmN0bmRYckN2Q1dhSTJqby1BdkVZTFJTMkhIYXZQSzI1U1VWem9KUkh1WllFa2plRm85b3JhYTZNeGdGQXI5UGZ6b0pn?oc=5"
-      },
-      {
-        "headline": "Anthropic Shares Fall 11% on Nasdaq 100 Debut as Investors Cash In After 87% Post-IPO Rally",
-        "source": "Tekedia",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWUUtMk9sU0ExcWpUdGg5RkV1S3R2UDZMS1hYbFdTdHZkdTN3dVNlMjNIV3dFQmpBUU95MktiVDVUV0pSZHQ3ZW5EOUFwemNoVnNFTDA4ZEpKNzFZTzFEdVBmR1J2ZzlGaERCYkoxQVpnUjFqVmIwa1lYajZfM0tkMGJQVlZqTUt3Mzc3R0tlUmxmQURUQ1NSSlpKLVVFdzV2VXFkQmg3eUVVUHJpcDhQMF93TXM?oc=5"
-      },
-      {
-        "headline": "Carlsberg India shares jump as much as 24% on debut, Reuters reports",
-        "source": "Digg",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xeXhZQk51Wm5QRkUydjY5UnpvMTNWVjM4cEotM2NFQzJuWTJzMmdubkUwZW1FYWhSVXlSc2ZLa1dZLWNxS0RTLWl6TFFhWFQtM0E?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 626,
-      "Macro & Economy": 392,
-      "Investment Banking & Deals": 574,
-      "Real Estate & REITs": 323,
-      "Earnings & Results": 183,
-      "Tech & Fintech": 336
+      "Stock Market & Equities": 638,
+      "Macro & Economy": 399,
+      "Investment Banking & Deals": 582,
+      "Real Estate & REITs": 327,
+      "Earnings & Results": 191,
+      "Tech & Fintech": 337
     }
   },
   {
