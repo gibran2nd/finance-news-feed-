@@ -2,7 +2,7 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-26T01:00:32.637617+00:00",
+    "generated": "2026-12-26T14:00:26.461594+00:00",
     "bullets": [
       {
         "headline": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows",
@@ -11,10 +11,16 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5"
       },
       {
-        "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+        "headline": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
         "source": "CNBC",
+        "section": "Stock Market & Equities",
+        "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+      },
+      {
+        "headline": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
+        "source": "AP",
         "section": "Tech & Fintech",
-        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVlwR1ZuR1RHbFhST0d5N2RSRHpIc0NLWHM1S1hscVZfbFllczlhU1otMWo3UmVSN0JRQ1BaX2hIZkZ3Q1c0MUxFUWxUNzUxbHlobjdjWjY1ekR1U0d2Wm5objVNMDV6VEphUVc1NU5JbmlhMlJYZk1oWDc0NFplSE81M1AxakZNRGFwQW9RRHJ5ZjhRWkl5N3ZpTGEtb0gxYVctbA?oc=5"
       },
       {
         "headline": "Straive, backed by EQT, files \u20b93,000 crore OFS-only IPO draft papers",
@@ -29,37 +35,31 @@
         "link": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
       },
       {
-        "headline": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-        "source": "AP",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
-      },
-      {
-        "headline": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+        "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
         "source": "Bloomberg",
         "section": "Stock Market & Equities",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension"
+        "link": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
       },
       {
-        "headline": "U.S., China Extend Trade Truce to July",
+        "headline": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
         "source": "WSJ",
-        "section": "Tech & Fintech",
-        "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_socialeconomyfeed"
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
       },
       {
-        "headline": "Blackstone Acquires Majority Stake In Greek Online Marketplace Skroutz",
-        "source": "ESM Magazine",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0Tk0zTWxldW8zN2hacE41bURGUlRId2lIdkRKMlJGMUR4ejY3dG82cnQ1U19BNS1heUFlZ0VJdm4yRmt2b0JDd205bW9IWU15T18ycFRXajZNeUhWenZWZjYyMUZiMkpwdEI5R0JFaURqMl9JTjkwUE9MSnlIQkx2eXVqcUNiajJzNjVEMjdCRWxDUlhBR08ybUZuWFF4a1AtaXVReEZ5ME5tcmFSNThQeExKUFk?oc=5"
+        "headline": "U.S. and China Extend Trade Truce to July",
+        "source": "NYT",
+        "section": "Tech & Fintech",
+        "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 718,
-      "Macro & Economy": 420,
-      "Investment Banking & Deals": 693,
-      "Real Estate & REITs": 347,
-      "Earnings & Results": 213,
-      "Tech & Fintech": 369
+      "Stock Market & Equities": 742,
+      "Macro & Economy": 424,
+      "Investment Banking & Deals": 746,
+      "Real Estate & REITs": 353,
+      "Earnings & Results": 218,
+      "Tech & Fintech": 400
     }
   },
   {
