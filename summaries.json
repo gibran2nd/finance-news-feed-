@@ -2,7 +2,7 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-26T23:00:26.641811+00:00",
+    "generated": "2026-12-27T14:00:30.686127+00:00",
     "bullets": [
       {
         "headline": "Straive, backed by EQT, files \u20b93,000 crore OFS-only IPO draft papers",
@@ -17,16 +17,22 @@
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5"
       },
       {
-        "headline": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+        "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
         "source": "CNBC",
-        "section": "Stock Market & Equities",
-        "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html"
+        "section": "Tech & Fintech",
+        "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
       },
       {
-        "headline": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-        "source": "AP",
-        "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMVlwR1ZuR1RHbFhST0d5N2RSRHpIc0NLWHM1S1hscVZfbFllczlhU1otMWo3UmVSN0JRQ1BaX2hIZkZ3Q1c0MUxFUWxUNzUxbHlobjdjWjY1ekR1U0d2Wm5objVNMDV6VEphUVc1NU5JbmlhMlJYZk1oWDc0NFplSE81M1AxakZNRGFwQW9RRHJ5ZjhRWkl5N3ZpTGEtb0gxYVctbA?oc=5"
+        "headline": "Anthropic Prices $83 IPO Above Range for Nasdaq Debut",
+        "source": "findarticles.com",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazJpV3FQY1Mzdk9jOUVVYVZsWGdZMndqbTF6Yk5oRlJYUUZxa0J6c25XOG1JcGVIMGVFUkxVaHhlZHRTb29pWk9DTTJwODd1MFI3dTBLblR6RjNtczFMSkhCUDhJVEtGSEZNRzhtTDlQWWhrWEpvbXFOc0lSUXdOanl5cU8?oc=5"
+      },
+      {
+        "headline": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+        "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion"
       },
       {
         "headline": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
@@ -35,31 +41,25 @@
         "link": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
       },
       {
-        "headline": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
-        "source": "Bloomberg",
+        "headline": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+        "source": "AP",
         "section": "Stock Market & Equities",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu"
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
       },
       {
         "headline": "InDrive Group Acquires Majority Stake in Krave, CCP Grants Approval",
         "source": "TechJuice",
         "section": "Investment Banking & Deals",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0hVelJEMWphTmhYNFlsZEotVGlmQjFkNElYb3dFbWtFZDlvMl80NUwxVkJCSzd6ZVE1RjNQaWcxOTNsRF9MUGNPTkY4MUN3RzlBamZfS1RwbFVvRTNxR3BWNk9vVGxDTHlmX2hWa25RcU85Z1RvcnVHaUV1Y0dCSk9teFVzWDA1SU5jVkpub3hpNHREaEVJ?oc=5"
-      },
-      {
-        "headline": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
-        "source": "WSJ",
-        "section": "Stock Market & Equities",
-        "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 766,
-      "Macro & Economy": 440,
-      "Investment Banking & Deals": 771,
-      "Real Estate & REITs": 368,
-      "Earnings & Results": 219,
-      "Tech & Fintech": 421
+      "Stock Market & Equities": 807,
+      "Macro & Economy": 479,
+      "Investment Banking & Deals": 803,
+      "Real Estate & REITs": 382,
+      "Earnings & Results": 224,
+      "Tech & Fintech": 447
     }
   },
   {
