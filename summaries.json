@@ -2,14 +2,8 @@
   {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
-    "generated": "2026-12-27T14:00:30.686127+00:00",
+    "generated": "2026-12-27T17:45:43.232931+00:00",
     "bullets": [
-      {
-        "headline": "Straive, backed by EQT, files \u20b93,000 crore OFS-only IPO draft papers",
-        "source": "FlipItMoney",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1VpaGg3VERRaThNOGxsamNZV2RINFRLWXRMNDh5T0hpUWRxVmZhQjlRUW85OV9Nd25EQnVCd3dmWXh4MVItZVhsM1hESUJEYXJhMWFXRDRrRTR0UkNfdzVWV2pCVXo0bnh3TUdnMVY5WVpPVFJoWkJkSXhmWkI4bjEtRFZJZXB6TWZBSGNtMWx2TkJONHpFSA?oc=5"
-      },
       {
         "headline": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows",
         "source": "Reuters",
@@ -21,12 +15,6 @@
         "source": "CNBC",
         "section": "Tech & Fintech",
         "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-      },
-      {
-        "headline": "Anthropic Prices $83 IPO Above Range for Nasdaq Debut",
-        "source": "findarticles.com",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOazJpV3FQY1Mzdk9jOUVVYVZsWGdZMndqbTF6Yk5oRlJYUUZxa0J6c25XOG1JcGVIMGVFUkxVaHhlZHRTb29pWk9DTTJwODd1MFI3dTBLblR6RjNtczFMSkhCUDhJVEtGSEZNRzhtTDlQWWhrWEpvbXFOc0lSUXdOanl5cU8?oc=5"
       },
       {
         "headline": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
@@ -51,15 +39,27 @@
         "source": "TechJuice",
         "section": "Investment Banking & Deals",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0hVelJEMWphTmhYNFlsZEotVGlmQjFkNElYb3dFbWtFZDlvMl80NUwxVkJCSzd6ZVE1RjNQaWcxOTNsRF9MUGNPTkY4MUN3RzlBamZfS1RwbFVvRTNxR3BWNk9vVGxDTHlmX2hWa25RcU85Z1RvcnVHaUV1Y0dCSk9teFVzWDA1SU5jVkpub3hpNHREaEVJ?oc=5"
+      },
+      {
+        "headline": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
+        "source": "WSJ",
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main"
+      },
+      {
+        "headline": "U.S. and China Extend Trade Truce to July",
+        "source": "NYT",
+        "section": "Tech & Fintech",
+        "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 807,
-      "Macro & Economy": 479,
-      "Investment Banking & Deals": 803,
-      "Real Estate & REITs": 382,
-      "Earnings & Results": 224,
-      "Tech & Fintech": 447
+      "Stock Market & Equities": 820,
+      "Macro & Economy": 486,
+      "Investment Banking & Deals": 818,
+      "Real Estate & REITs": 386,
+      "Earnings & Results": 226,
+      "Tech & Fintech": 456
     }
   },
   {
