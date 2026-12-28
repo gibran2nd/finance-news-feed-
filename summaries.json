@@ -1,5 +1,68 @@
 [
   {
+    "week": "2026-W53",
+    "label": "Week of December 28 \u2013 January 1, 2027",
+    "generated": "2026-12-28T12:00:34.415127+00:00",
+    "bullets": [
+      {
+        "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "source": "CNBC",
+        "section": "Macro & Economy",
+        "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      {
+        "headline": "Firm dollar, Fed rate hike bets keep gold under pressure",
+        "source": "Reuters",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5"
+      },
+      {
+        "headline": "Japan\u2019s Education Minister Quits Over Fundraising Scandal",
+        "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi"
+      },
+      {
+        "headline": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+        "source": "Investing.com",
+        "section": "Stock Market & Equities",
+        "link": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+      },
+      {
+        "headline": "Global equity funds draw largest weekly inflow in five weeks",
+        "source": "Reuters",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2pqVDVsY2VxMXFXN2stOG0yTWlPcF9hT3pDQWQ5aGdDM2QtLXBBU0R1T0xmRlFrSjFoODRJX3hSdGhIT1htQUZpWXhRZS1Qd0d3a2IwX3lBWE96UGYyaUZWdGFBS3h6SEJzc1pKVFZuZGxPN3I4Z0pQUlYxRmhleW9R?oc=5"
+      },
+      {
+        "headline": "Hong Kong IPO Rush, Chip Firms Set to Lead $348M in Deals",
+        "source": "Gotrade",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wSFg1bkNoTjE2bHVlTDJRY0ViSk5mTDRRRC14SmlMN3U1V1E4bDFxbHlZdUlmMGUwTTFKQkdoX1hJY2tJb2RDRE15NENJeklqWnFVbmVsdEppWjdLLUxwVDFsQkpiWG9HMnRmeHFrSlJzRkU?oc=5"
+      },
+      {
+        "headline": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
+        "source": "Reuters",
+        "section": "Stock Market & Equities",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+      },
+      {
+        "headline": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
+        "source": "Reuters",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5"
+      }
+    ],
+    "section_counts": {
+      "Stock Market & Equities": 66,
+      "Macro & Economy": 45,
+      "Investment Banking & Deals": 52,
+      "Real Estate & REITs": 16,
+      "Earnings & Results": 7,
+      "Tech & Fintech": 38
+    }
+  },
+  {
     "week": "2026-W52",
     "label": "Week of December 21\u201325, 2026",
     "generated": "2026-12-27T23:00:32.814339+00:00",
