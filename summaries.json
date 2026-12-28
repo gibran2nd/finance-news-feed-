@@ -2,13 +2,19 @@
   {
     "week": "2026-W53",
     "label": "Week of December 28 \u2013 January 1, 2027",
-    "generated": "2026-12-28T15:00:31.266444+00:00",
+    "generated": "2026-12-28T18:00:35.286132+00:00",
     "bullets": [
       {
         "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
         "source": "CNBC",
         "section": "Macro & Economy",
         "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      {
+        "headline": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+        "source": "Reuters",
+        "section": "Earnings & Results",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
       },
       {
         "headline": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
@@ -23,10 +29,10 @@
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmwtMUNoMVo2TVEyZTlSaVdRc1I0dDdvR1dHVDlISm5VTzd3bUhYclpyODJoMGxyVDRVRWRSSDFCVHFrY0xWTlhMelJDOWFRallYQVRFQm9FNWMyWWZ3WThabTlyQmlaV3dtMy1HRkV4MFdfMEFpamF3TWlQN0U0dmstc05DUWdUa09qeTQxUWZ2bHpLUURCRGRzOGNrZGNfd2lmYTZORzFWQ3lhT1JmaHlJZ2thSlR5bGZuQ0pJWEstWGdGNk5BNW9qQVpnVXM?oc=5"
       },
       {
-        "headline": "Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today\u2019s Market",
-        "source": "Barron's",
-        "section": "Tech & Fintech",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14NHRLcFg0aGlrMEEyc3lyVFJyRm9QQTJBUWZXOGR1R3ZELVlGbUtQTjhpcFpfNUk3eGV3T2g4YUI5XzVmSnZ3N0wyLUgyUHpVZEU3LTlhanVRRXJOd3lISjJBa1Q?oc=5"
+        "headline": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
+        "source": "Investing.com",
+        "section": "Macro & Economy",
+        "link": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232"
       },
       {
         "headline": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
@@ -35,31 +41,25 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5"
       },
       {
-        "headline": "Analysis-US stock bull market under pressure as 2027 kicks off",
-        "source": "Investing.com",
-        "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/analysisus-stock-bull-market-under-pressure-as-2027-kicks-off-5104311"
-      },
-      {
-        "headline": "Hong Kong IPO Rush, Chip Firms Set to Lead $348M in Deals",
-        "source": "Gotrade",
+        "headline": "OpenAI Investors See 'Crunch Period' Ahead For Trillion-Dollar IPO Target: Report",
+        "source": "Investor's Business Daily",
         "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wSFg1bkNoTjE2bHVlTDJRY0ViSk5mTDRRRC14SmlMN3U1V1E4bDFxbHlZdUlmMGUwTTFKQkdoX1hJY2tJb2RDRE15NENJeklqWnFVbmVsdEppWjdLLUxwVDFsQkpiWG9HMnRmeHFrSlJzRkU?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wQ0MwQTI4U1RGNkZZWDNlRHFuY1NqWGk2UmMzeV9kbFZuZVRJRnFqYlBHMXFHUS1rVzZ6MWtZTTV0eEVrYUZqSThxNHNRWkdjc2FUaHNMTTR4SEF0ZS1UUHIxenFneTJscDR2M1ZvNk1wVlc0eDBMOEhMcXJmNU0?oc=5"
       },
       {
-        "headline": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+        "headline": "Investor risk aversion flares after US attacks on Cuba",
         "source": "Reuters",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 82,
-      "Macro & Economy": 57,
-      "Investment Banking & Deals": 69,
-      "Real Estate & REITs": 25,
-      "Earnings & Results": 14,
-      "Tech & Fintech": 43
+      "Stock Market & Equities": 109,
+      "Macro & Economy": 70,
+      "Investment Banking & Deals": 77,
+      "Real Estate & REITs": 42,
+      "Earnings & Results": 25,
+      "Tech & Fintech": 67
     }
   },
   {
