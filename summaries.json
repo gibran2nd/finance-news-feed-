@@ -2,7 +2,7 @@
   {
     "week": "2026-W53",
     "label": "Week of December 28 \u2013 January 1, 2027",
-    "generated": "2026-12-28T18:00:35.286132+00:00",
+    "generated": "2026-12-28T21:56:50.288902+00:00",
     "bullets": [
       {
         "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -11,22 +11,34 @@
         "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
       },
       {
+        "headline": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
+        "source": "Bloomberg",
+        "section": "Stock Market & Equities",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts"
+      },
+      {
+        "headline": "U.S. Stocks Decline Slightly After Cuba Strike",
+        "source": "WSJ",
+        "section": "Stock Market & Equities",
+        "link": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main"
+      },
+      {
+        "headline": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+        "source": "MarketWatch",
+        "section": "Macro & Economy",
+        "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+      },
+      {
+        "headline": "Putin admits Russian missile crossed into Finland last week, says it was an \u2018unintentional\u2019 incident",
+        "source": "AP",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5"
+      },
+      {
         "headline": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
         "source": "Reuters",
         "section": "Earnings & Results",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
-      },
-      {
-        "headline": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
-        "source": "Bloomberg",
-        "section": "Stock Market & Equities",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder"
-      },
-      {
-        "headline": "Ares $22 billion private credit fund redemption requests decline in fourth quarter",
-        "source": "Reuters",
-        "section": "Earnings & Results",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmwtMUNoMVo2TVEyZTlSaVdRc1I0dDdvR1dHVDlISm5VTzd3bUhYclpyODJoMGxyVDRVRWRSSDFCVHFrY0xWTlhMelJDOWFRallYQVRFQm9FNWMyWWZ3WThabTlyQmlaV3dtMy1HRkV4MFdfMEFpamF3TWlQN0U0dmstc05DUWdUa09qeTQxUWZ2bHpLUURCRGRzOGNrZGNfd2lmYTZORzFWQ3lhT1JmaHlJZ2thSlR5bGZuQ0pJWEstWGdGNk5BNW9qQVpnVXM?oc=5"
       },
       {
         "headline": "Dollar strengthens amid fragile sentiment, yen on intervention watch",
@@ -35,31 +47,19 @@
         "link": "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232"
       },
       {
-        "headline": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
+        "headline": "Ares $22 billion private credit fund redemption requests decline in fourth quarter",
         "source": "Reuters",
-        "section": "Stock Market & Equities",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5"
-      },
-      {
-        "headline": "OpenAI Investors See 'Crunch Period' Ahead For Trillion-Dollar IPO Target: Report",
-        "source": "Investor's Business Daily",
-        "section": "Investment Banking & Deals",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wQ0MwQTI4U1RGNkZZWDNlRHFuY1NqWGk2UmMzeV9kbFZuZVRJRnFqYlBHMXFHUS1rVzZ6MWtZTTV0eEVrYUZqSThxNHNRWkdjc2FUaHNMTTR4SEF0ZS1UUHIxenFneTJscDR2M1ZvNk1wVlc0eDBMOEhMcXJmNU0?oc=5"
-      },
-      {
-        "headline": "Investor risk aversion flares after US attacks on Cuba",
-        "source": "Reuters",
-        "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5"
+        "section": "Earnings & Results",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmwtMUNoMVo2TVEyZTlSaVdRc1I0dDdvR1dHVDlISm5VTzd3bUhYclpyODJoMGxyVDRVRWRSSDFCVHFrY0xWTlhMelJDOWFRallYQVRFQm9FNWMyWWZ3WThabTlyQmlaV3dtMy1HRkV4MFdfMEFpamF3TWlQN0U0dmstc05DUWdUa09qeTQxUWZ2bHpLUURCRGRzOGNrZGNfd2lmYTZORzFWQ3lhT1JmaHlJZ2thSlR5bGZuQ0pJWEstWGdGNk5BNW9qQVpnVXM?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 109,
-      "Macro & Economy": 70,
-      "Investment Banking & Deals": 77,
-      "Real Estate & REITs": 42,
-      "Earnings & Results": 25,
-      "Tech & Fintech": 67
+      "Stock Market & Equities": 122,
+      "Macro & Economy": 87,
+      "Investment Banking & Deals": 91,
+      "Real Estate & REITs": 56,
+      "Earnings & Results": 30,
+      "Tech & Fintech": 75
     }
   },
   {
