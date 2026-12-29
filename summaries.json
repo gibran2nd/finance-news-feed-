@@ -2,7 +2,7 @@
   {
     "week": "2026-W53",
     "label": "Week of December 28 \u2013 January 1, 2027",
-    "generated": "2026-12-29T19:35:11.663880+00:00",
+    "generated": "2026-12-29T22:00:28.922688+00:00",
     "bullets": [
       {
         "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
@@ -11,10 +11,16 @@
         "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
       },
       {
-        "headline": "Firm dollar, Fed rate hike bets keep gold under pressure",
+        "headline": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
         "source": "Reuters",
+        "section": "Tech & Fintech",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5"
+      },
+      {
+        "headline": "Gold Falls Amid Expectations for More Rate Hikes",
+        "source": "WSJ",
         "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5"
+        "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
       },
       {
         "headline": "Axiom Solutions Lands S&P 500 Seat as IonQ Moves Up to MidCap 400",
@@ -23,43 +29,37 @@
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBobTg5alplZ2FuMEVNSEk3clRoQlpkMWh4NnN2MVpUSkZ6MDU2V0d5dXNxTzN5aXhoSmZsTG1MR3IzbGpYdDlQZHU4Sk9NTE9yUjN6UDE4X0ZUaThteEVnWHlCd0ZoQlBCYjhEdXBkWnF2cG9CM2c?oc=5"
       },
       {
+        "headline": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
+        "source": "MarketWatch",
+        "section": "Stock Market & Equities",
+        "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+      },
+      {
+        "headline": "Anthony Davis going to Warriors, Draymond Green to Wizards in blockbuster trade, AP source says",
+        "source": "AP",
+        "section": "Investment Banking & Deals",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaGlUU2pmVngxVF9mS09ONnJ2S1pldVRGQkdZMzNIek1KMV9Kb281NUM3azFNZXN4ZW00MHJlLVM5SVExMXMxbFk5Ql9SRFN3VzQtelIxSTNCZExvdG5tN1daYUk2ZlpkZ1lXQ3VaY1RIRDktSXNxVkprUEdaNW9JS2s3Z2dVMnEtQURBaW5YR3Atdmx4d19Oc3BjX2VOQjRMSi1GbWNB?oc=5"
+      },
+      {
         "headline": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
         "source": "MarketWatch",
         "section": "Stock Market & Equities",
         "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories"
       },
       {
-        "headline": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
-        "source": "Bloomberg",
-        "section": "Stock Market & Equities",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks"
-      },
-      {
-        "headline": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
-        "source": "FT",
+        "headline": "SMFG Confirms Considering Additional Stake in Yes Bank",
+        "source": "India News Network",
         "section": "Investment Banking & Deals",
-        "link": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84"
-      },
-      {
-        "headline": "Dollar pauses after rally as investors take Cuba strike in stride",
-        "source": "Reuters",
-        "section": "Macro & Economy",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
-      },
-      {
-        "headline": "Stock Market Today: Treasury Yields Rise as Investors Shrug Off Cuba Strikes",
-        "source": "WSJ",
-        "section": "Stock Market & Equities",
-        "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUUVHRDZLZGg3cTd3V0h5cHdSeU1xSXVKMVM1SC1RVzI5YzVxNDljZF9ld2wzenNtVmpXaktudjZLTFZjc1JzM3BaNVJLYmFfZ3VVSHVwMG9QMlo2OGhHeDVKY1laaUpxdWxQTFd4ell1SjBOZVJmdUZEcVd0c1dHbXIwSWVzVUhYX3lmVno4cmV5LXJreDU0b010S2g?oc=5"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 236,
-      "Macro & Economy": 198,
-      "Investment Banking & Deals": 327,
-      "Real Estate & REITs": 102,
-      "Earnings & Results": 69,
-      "Tech & Fintech": 141
+      "Stock Market & Equities": 246,
+      "Macro & Economy": 209,
+      "Investment Banking & Deals": 354,
+      "Real Estate & REITs": 111,
+      "Earnings & Results": 83,
+      "Tech & Fintech": 145
     }
   },
   {
