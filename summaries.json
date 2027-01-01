@@ -2,14 +2,8 @@
   {
     "week": "2026-W53",
     "label": "Week of December 28 \u2013 January 1, 2027",
-    "generated": "2026-12-31T22:00:25.604616+00:00",
+    "generated": "2027-01-01T01:00:39.983918+00:00",
     "bullets": [
-      {
-        "headline": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-        "source": "Investing.com",
-        "section": "Macro & Economy",
-        "link": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446"
-      },
       {
         "headline": "What new memory price forecasts mean for Micron \u2014 plus, Starbucks experiments",
         "source": "CNBC",
@@ -41,25 +35,31 @@
         "link": "https://www.bloomberg.com/news/articles/2026-12-31/how-the-us-economy-job-market-and-inflation-look-heading-into-2027"
       },
       {
+        "headline": "Copper surges after Trump imposes new tariff",
+        "source": "FT",
+        "section": "Macro & Economy",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5"
+      },
+      {
+        "headline": "Copper prices are surging. Here are the winners and losers from Trump\u2019s latest tariff action.",
+        "source": "MarketWatch",
+        "section": "Stock Market & Equities",
+        "link": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories"
+      },
+      {
         "headline": "Inside India newsletter: Gold\u2019s worst drop since 2013 puts India\u2019s booming loan industry at risk",
         "source": "CNBC",
         "section": "Stock Market & Equities",
         "link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
-      },
-      {
-        "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
-        "source": "MarketWatch",
-        "section": "Stock Market & Equities",
-        "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
       }
     ],
     "section_counts": {
-      "Stock Market & Equities": 560,
-      "Macro & Economy": 469,
-      "Investment Banking & Deals": 576,
-      "Real Estate & REITs": 182,
-      "Earnings & Results": 190,
-      "Tech & Fintech": 245
+      "Stock Market & Equities": 571,
+      "Macro & Economy": 478,
+      "Investment Banking & Deals": 607,
+      "Real Estate & REITs": 189,
+      "Earnings & Results": 192,
+      "Tech & Fintech": 249
     }
   },
   {
